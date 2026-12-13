@@ -1,0 +1,13 @@
+# This repo only holds builds. Never commit signing keys, secrets or game source.
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+.env
+.env.*
+export_credentials.cfg
+.godot/
+*.gd
+project.godot
+export_presets.cfg
