@@ -26,6 +26,27 @@ Primal Tag is a 3D tag game where every player is an ape. You move like one: knu
 - **Online lobbies:** share a 6-letter join code, lock it with a 4-digit PIN, or pick a lobby from the list
 - **Store:** earn Primal Coins by playing and spend them on furs, hats, face gear and trails. No real-money purchases, no ads, no accounts.
 
+## What's new
+
+**0.5.6 · VR 0.1.8 (latest)**
+- Fixed "App not installed" on Android 11+ and Quest.
+- Online play uses the new lobby server address. Older versions can't go online, so please update.
+
+**0.5.4 · VR 0.1.6: online play**
+- Create a lobby (you're the host) and share the 6-letter code, or pick one from the public lobby list.
+- Optional 4-digit PIN, checked by the server. Unlisted lobbies. Quest tap keypad.
+
+**0.5.3: smoother phones**
+- New Auto graphics setting and a much lighter Low setting for budget phones.
+- Webcam motion controls in the main game.
+
+**Earlier**
+- 0.5.2 Crystal Caves biome and new plant · 0.5.1 multi-biome island · 0.5.0 Free Roam mode
+- 0.4.9 jungle trees with swinging vines · 0.4.8 Quest VR version, new throw sound · 0.4.5–0.4.7 first-person arms, touch fix, punches
+- 0.4.0–0.4.4 one big open world, theme song and music slider · 0.3.0 first Android version with LAN play, store and touch controls
+
+See the full list on the website's Updates section.
+
 ## Downloads
 
 | Device | File | Version |

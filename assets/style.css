@@ -254,3 +254,8 @@ details p{color:var(--mute);margin:8px 0 0}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .js .reveal{opacity:1;transform:none}
 }
+/* What's new */
+.log{display:grid;gap:12px;max-width:860px}
+.log details ul{color:var(--mute);margin:8px 0 0;padding-left:20px}
+.log details li{margin:4px 0}
+.log summary small{color:var(--banana);font-weight:600;margin-left:8px}
