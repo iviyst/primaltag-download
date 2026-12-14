@@ -1,8 +1,7 @@
 <p align="center">
-  <img src="assets/img/icon.png" width="120" alt="Primal Tag icon">
+  <img src="assets/img/logo.png" width="460" alt="Primal Tag">
 </p>
 
-<h1 align="center">Primal Tag</h1>
 
 <p align="center">
   <b>Be the ape.</b> Knuckle-run, climb anything, swing through the trees and tag everyone, with friends anywhere in the world.<br>
@@ -24,11 +23,17 @@ Primal Tag is a 3D tag game where every player is an ape. You move like one: knu
 - **9 modes:** Capture the Banana Tree (4 v 4), Classic Tag, Infection, Freeze Tag, Banana Grab, Banana Bomb, Crown Keeper, Floor is Lava and Free Roam
 - **8 worlds:** Canopy Grove, Bayou Swamp, Glacier Caves, Lava Isles, Frostline Station, Cloud Kingdom, Crystal Caves and one big Open World
 - **Online lobbies:** share a 6-letter join code, lock it with a 4-digit PIN, or pick a lobby from the list
+- **Primal Protection anti-cheat:** built in, so online and LAN games stay fair
 - **Store:** earn Primal Coins by playing and spend them on furs, hats, face gear and trails. No real-money purchases, no ads, no accounts.
 
 ## What's new
 
-**0.5.6 · VR 0.1.8 (latest)**
+**0.5.7 · VR 0.1.9 (latest)**
+- 🔒 **Primal Protection anti-cheat** built in (see below).
+- 🆕 **Update alerts:** the game tells you when a new version or hotfix is out, with **Update now** or **Remind me later**.
+- New app icon with no white border, and a new loading screen: the Primal Tag logo, then Primal Protection.
+
+**0.5.6 · VR 0.1.8**
 - Fixed "App not installed" on Android 11+ and Quest.
 - Online play uses the new lobby server address. Older versions can't go online, so please update.
 
@@ -51,31 +56,52 @@ See the full list on the website's Updates section.
 
 | Device | File | Version |
 |---|---|---|
-| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.6 |
-| 💻 Windows 10/11 (64-bit), includes webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.6 |
-| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.8 |
+| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.7 |
+| 💻 Windows 10/11 (64-bit), includes webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.7 |
+| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.9 |
 
-Everyone in an online or LAN game needs the same version.
+Everyone in an online or LAN game needs the same version. Only download from this page: Primal Protection only lets these official files play online.
+
+## 🔒 Primal Protection anti-cheat
+
+<p><img src="assets/img/primal-protection.png" width="460" alt="Primal Protection anti-cheat"></p>
+
+Every copy of Primal Tag has Primal Protection built in. It starts with the game and keeps checking while you play.
+
+- **Official downloads only.** Online play only works with the exact files from this page. A copy from anywhere else, or one that was changed, is caught.
+- **Tamper and injection checks.** Hacking tools, injected code, debuggers and modded game files are spotted.
+- **Cheat tools.** On PC it looks for memory editors, injectors and decompilers while the game is open.
+- **Speed and teleport hacks.** The host checks every player's movement. Anyone moving impossibly fast, teleporting or flying gets snapped back, and repeat cheaters are removed.
+- **Coins and saves.** Coins edited in memory and save files edited outside the game are caught.
+
+If it finds a problem, online and LAN play turn off and the game shows why. Solo play still works. Close the cheat tool, or install the official version from this page, to fix it.
 
 ## How to install
 
+Already have an older version? Install the new one right over it. **Never uninstall first**, or you lose your coins.
+
 ### 📱 Android
 
-1. Open the [Android download](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) on the phone.
-2. Tap the finished download (or find `PrimalTag.apk` in Files → Downloads).
-3. If Android blocks it, tap **Settings** and turn on **Allow from this source** for your browser or Files app, then go back.
-4. Tap **Install**. If Play Protect asks, tap **More details → Install anyway**.
-5. Open **Primal Tag** from the home screen.
+1. On the phone, delete any old `PrimalTag.apk` from your Downloads folder.
+2. Open the [Android download](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) on the phone and wait until it finishes (about 80 MB, so use Wi-Fi).
+3. Tap the finished download (or open **Files → Downloads** and tap `PrimalTag.apk`).
+4. If Android blocks it, tap **Settings** and turn on **Allow from this source** for your browser or Files app, then go back.
+5. Tap **Install** (or **Update**). If Play Protect asks, tap **More details → Install anyway**.
+6. Open **Primal Tag** from the home screen. You'll see the Primal Tag logo, then Primal Protection, then the menu.
 
-To update, install the new APK over the old one. Your coins and outfits stay.
+**Updating:** the game tells you when a new version is out. Tap **Update now**, then do steps 3 to 5. Your coins and outfits stay.
+**"App not installed"?** Delete the download, get it again and let it finish. Versions before 0.5.6 had a bug that caused this. Don't uninstall the game.
 
 ### 💻 Windows
 
 1. Download [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip).
-2. Right-click it → **Extract All…**. Keep `PrimalTag.exe` and `PrimalTag.pck` in the same folder.
-3. Double-click `PrimalTag.exe`.
-4. If you see "Windows protected your PC", click **More info → Run anyway**.
-5. If the firewall asks, click **Allow** so LAN games work.
+2. Open **Downloads**, right-click the zip → **Extract All…**, pick a folder you'll find again (like `Documents\Primal Tag`) and click **Extract**.
+3. Keep `PrimalTag.exe` and `PrimalTag.pck` together in that folder, and don't rename or change them.
+4. Double-click `PrimalTag.exe`. (Right-click → **Send to → Desktop** makes a shortcut.)
+5. If you see "Windows protected your PC", click **More info → Run anyway**.
+6. If the firewall asks, click **Allow** so LAN games work.
+
+**Updating:** the game tells you when a new version is out. Click **Update now**, then extract the new zip into the same folder and choose **Replace the files**. Your coins stay.
 
 ### 🥽 Meta Quest
 
@@ -85,6 +111,8 @@ To update, install the new APK over the old one. Your coins and outfits stay.
 4. In the headset, **Allow** USB debugging.
 5. Drag the APK onto SideQuest (or use **Install APK** in Developer Hub).
 6. In the headset, open **Library → Unknown Sources → Primal Tag**.
+
+**Updating:** the game tells you when a new version is out. Download the new `PrimalTag-Quest.apk` and install it the same way, over the old one. Your coins stay.
 
 ### 📷 Webcam mode (Windows)
 

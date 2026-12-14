@@ -1,0 +1,50 @@
+{
+  "_about": "Read by the game to offer updates and to check that a copy is an official download. Add each new release's hashes; keep the old ones.",
+  "android": {
+    "version": "0.5.7",
+    "build": 22,
+    "url": "https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk",
+    "hotfix": false,
+    "notes": [
+      "Primal Protection anti-cheat is built in",
+      "Update alerts: Update now or Remind me later",
+      "New app icon and loading screen"
+    ]
+  },
+  "windows": {
+    "version": "0.5.7",
+    "build": 22,
+    "url": "https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip",
+    "hotfix": false,
+    "notes": [
+      "Primal Protection anti-cheat is built in",
+      "Update alerts: Update now or Remind me later",
+      "New app icon and loading screen"
+    ]
+  },
+  "quest": {
+    "version": "0.1.9",
+    "build": 10,
+    "url": "https://github.com/iviyst/primaltag-download#-meta-quest",
+    "hotfix": false,
+    "notes": [
+      "Primal Protection anti-cheat is built in",
+      "Update alerts: Update now or Remind me later",
+      "New app icon and loading screen"
+    ]
+  },
+  "official": {
+    "android": [
+      "6e9ab80e07a8934b1313fc05ea4637092530e76adac4a30e37305634859679d8"
+    ],
+    "quest": [
+      "56403bc932927453292ab9a3e31999fed375e72ad71503a5f0de72da0f6cb4f9"
+    ],
+    "windows_pck": [
+      "86c81a02a3fb843194e3061e8a361ad2b6a1d60b6960333bf99338973463e751"
+    ],
+    "windows_exe": [
+      "034cf5d6053ec1245ecc06e86b24f9ec05a6a298ce53a4f3c7621ef63abc0908"
+    ]
+  }
+}
