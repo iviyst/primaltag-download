@@ -46,7 +46,7 @@ lb.addEventListener("click", closeLb);
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeLb(); });
 
 // Live lobby list from the game's lobby server (public list only: no codes or PINs are shown)
-const LOBBY_URL = "https://primaltag-server.primal-ttags.workers.dev/lobbies";
+const LOBBY_URL = "https://primaltag-server.primal-tags.workers.dev/lobbies";
 const WORLDS = { canopy: "Canopy Grove", swamp: "Bayou Swamp", glacier: "Glacier Caves", lava: "Lava Isles", frost: "Frostline Station",
   cloud: "Cloud Kingdom", caves: "Crystal Caves", open: "Open World", openworld: "Open World", island: "Open World" };
 const MODES = { ctb: "Capture the Banana Tree", classic: "Classic Tag", infection: "Infection", freeze: "Freeze Tag", banana: "Banana Grab",
