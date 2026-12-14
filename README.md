@@ -1,10 +1,120 @@
-# Primal Tag
+<p align="center">
+  <img src="assets/img/icon.png" width="120" alt="Primal Tag icon">
+</p>
 
-**[Download Primal Tag for Android](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk)** · **[Website](https://iviyst.github.io/primaltag-download/)**
+<h1 align="center">Primal Tag</h1>
 
-A 3D ape tag game: run on your knuckles, climb, swing on vines and tag your friends. Nine modes, eight worlds, phone, PC and Meta Quest VR.
+<p align="center">
+  <b>Be the ape.</b> Knuckle-run, climb anything, swing through the trees and tag everyone, with friends anywhere in the world.<br>
+  <a href="https://iviyst.github.io/primaltag-download/"><b>🌐 Website</b></a> ·
+  <a href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk"><b>📱 Android</b></a> ·
+  <a href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip"><b>💻 Windows</b></a> ·
+  <a href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk"><b>🥽 Meta Quest</b></a>
+</p>
 
-Version 0.5.3 (runs much smoother on phones). Open the link on the phone, then open the downloaded file to install.
-If Android asks, allow installs from this browser or Files app ("Install unknown apps").
+<p align="center">
+  <img src="assets/img/furs.jpg" width="49%" alt="Apes in different furs">
+  <img src="assets/img/ctb-action.jpg" width="49%" alt="Capture the Banana Tree">
+</p>
 
-This repository holds only the Android download and the website. The game's source code is not published here.
+## What is it?
+
+Primal Tag is a 3D tag game where every player is an ape. You move like one: knuckle-running, climbing walls hand over hand, grabbing ledges, swinging from vines and slapping whoever is in reach. Play bots right away, join friends online with a code, or play on the same Wi-Fi. Phones, PCs and Quest headsets all play in the same match.
+
+- **9 modes:** Capture the Banana Tree (4 v 4), Classic Tag, Infection, Freeze Tag, Banana Grab, Banana Bomb, Crown Keeper, Floor is Lava and Free Roam
+- **8 worlds:** Canopy Grove, Bayou Swamp, Glacier Caves, Lava Isles, Frostline Station, Cloud Kingdom, Crystal Caves and one big Open World
+- **Online lobbies:** share a 6-letter join code, lock it with a 4-digit PIN, or pick a lobby from the list
+- **Store:** earn Primal Coins by playing and spend them on furs, hats, face gear and trails. No real-money purchases, no ads, no accounts.
+
+## Downloads
+
+| Device | File | Version |
+|---|---|---|
+| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.4 |
+| 💻 Windows 10/11 (64-bit), includes webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.4 |
+| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.6 |
+
+Everyone in an online or LAN game needs the same version.
+
+## How to install
+
+### 📱 Android
+
+1. Open the [Android download](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) on the phone.
+2. Tap the finished download (or find `PrimalTag.apk` in Files → Downloads).
+3. If Android blocks it, tap **Settings** and turn on **Allow from this source** for your browser or Files app, then go back.
+4. Tap **Install**. If Play Protect asks, tap **More details → Install anyway**.
+5. Open **Primal Tag** from the home screen.
+
+To update, install the new APK over the old one. Your coins and outfits stay.
+
+### 💻 Windows
+
+1. Download [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip).
+2. Right-click it → **Extract All…**. Keep `PrimalTag.exe` and `PrimalTag.pck` in the same folder.
+3. Double-click `PrimalTag.exe`.
+4. If you see "Windows protected your PC", click **More info → Run anyway**.
+5. If the firewall asks, click **Allow** so LAN games work.
+
+### 🥽 Meta Quest
+
+1. Turn on **Developer Mode** once: Meta Horizon phone app → **Devices** → your headset → **Headset settings** → **Developer mode**.
+2. Download [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) on your PC.
+3. Install **SideQuest** (Advanced Installer) or **Meta Quest Developer Hub** and connect the headset by USB-C.
+4. In the headset, **Allow** USB debugging.
+5. Drag the APK onto SideQuest (or use **Install APK** in Developer Hub).
+6. In the headset, open **Library → Unknown Sources → Primal Tag**.
+
+### 📷 Webcam mode (Windows)
+
+1. Plug in a webcam and start the Windows version.
+2. In the main menu set **Controls** to **Webcam**, then click **📷**. A tracker page opens in your browser.
+3. Allow the camera and stand back so your head, shoulders and hands are in view.
+4. Keep the game and the browser page both on screen, then start a match. **Space** re-centres.
+
+Slap your hands down and push to hop, make a fist near a vine to swing, swing a hand into apes to tag, and fist-swing-open to throw. The camera picture stays on your computer.
+
+## How to play online
+
+1. Tap **🌍 ONLINE** on the main menu.
+2. **Create a lobby** to host. Copy the 6-letter join code and send it to friends. Add a 4-digit PIN if you want it locked, and choose public or unlisted.
+3. Or **join**: type a friend's code (and PIN), or tap a lobby under **Lobbies open now**.
+
+Games go through a small lobby server, so players never see each other's IP address. PINs are checked by the server and never shown to anyone. For games on the same Wi-Fi, use the **📶 LAN** button.
+
+## Controls
+
+| Action | Keyboard + mouse | Gamepad | Phone | Quest |
+|---|---|---|---|---|
+| Move | W A S D | Left stick | Drag left side | Push with your hands |
+| Look | Mouse | Right stick | Drag right side | Your head · right stick turns |
+| Jump | Space | A | JUMP | Push off and let go |
+| Slap left / right | Left / right click (or Q / E) | X / B or bumpers | SLAP L / SLAP R | Swing a hand |
+| Throw | R or middle click | Right trigger | THROW | Hold trigger, swing, release |
+| First / third person | V | Y | CAM | Always first person |
+| Free look | Hold Alt or C | Press right stick | – | – |
+| Emotes | 1 wave · 2 chest beat · 3 hoot | D-pad up · left · right | WAVE | X · Y · A · B |
+| Scores | Hold Tab | Back | – | Wrist panel |
+| Pause | Esc or P | Start | II | Left menu button |
+
+## Screenshots
+
+<p>
+  <img src="assets/img/island.jpg" width="32%" alt="Open World">
+  <img src="assets/img/gator.jpg" width="32%" alt="Bayou Swamp">
+  <img src="assets/img/caves.jpg" width="32%" alt="Crystal Caves">
+  <img src="assets/img/lava-flood.jpg" width="32%" alt="Floor is Lava">
+  <img src="assets/img/online-list.jpg" width="32%" alt="Play Online">
+  <img src="assets/img/vr-grip.jpg" width="32%" alt="VR hands">
+</p>
+
+More on the [website](https://iviyst.github.io/primaltag-download/).
+
+## Credits
+
+- Jungle trees: "Realistic Jungle Tree (Avatar)" by Garecra, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (Sketchfab), simplified for the game.
+- Killer plant: "Cartoon flesh-eating plant with animations" by Jungle Jim, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (Sketchfab), simplified for the game.
+- Swamp props: "Swamp Remake" pack by EmacEArt, used under its license.
+- Made with [Godot 4](https://godotengine.org).
+
+This repository holds only the game downloads and the website. The game's source code is not published here.

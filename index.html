@@ -3,205 +3,406 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Primal Tag: ape tag on phone, PC and VR</title>
-<meta name="description" content="Primal Tag is a 3D ape tag game. Run on your knuckles, climb, swing on vines and tag your friends across jungles, swamps, glaciers, lava and crystal caves. Android, Windows and Meta Quest.">
-<meta property="og:title" content="Primal Tag">
-<meta property="og:description" content="Run, climb, swing and tag as an ape. Nine modes, eight worlds, phone, PC and VR.">
+<title>Primal Tag: be the ape</title>
+<meta name="description" content="Primal Tag is a 3D ape tag game. Knuckle-run, climb, swing on vines and tag your friends online across jungles, swamps, glaciers, lava and crystal caves. Android, Windows and Meta Quest, all playing together.">
+<meta name="theme-color" content="#0b1a0f">
+<meta property="og:title" content="Primal Tag: be the ape">
+<meta property="og:description" content="Run, climb, swing and tag as an ape. Online lobbies, nine modes, eight worlds, phone, PC and VR.">
 <meta property="og:image" content="https://iviyst.github.io/primaltag-download/assets/img/furs.jpg">
 <link rel="icon" href="assets/img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
-<header class="nav">
-  <a class="brand" href="#top"><img src="assets/img/icon.png" alt="" width="32" height="32"> Primal Tag</a>
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><img src="assets/img/icon.png" alt="" width="34" height="34"><span>Primal Tag</span></a>
   <nav>
     <a href="#modes">Modes</a>
     <a href="#worlds">Worlds</a>
-    <a href="#moves">Moves</a>
-    <a href="#store">Store</a>
-    <a href="#play">Platforms</a>
-    <a href="#multiplayer">Multiplayer</a>
+    <a href="#online">Online</a>
+    <a href="#install">Install</a>
+    <a href="#controls">Controls</a>
     <a href="#gallery">Gallery</a>
-    <a class="btn small" href="#download">Download</a>
+    <a class="btn small" href="#download">Get it free</a>
   </nav>
 </header>
 
-<section id="top" class="hero" style="background-image:linear-gradient(180deg,rgba(8,20,10,.35),rgba(8,20,10,.92)),url(assets/img/furs.jpg)">
+<!-- HERO -->
+<section id="top" class="hero">
+  <div class="hero-bg" style="background-image:url(assets/img/furs.jpg)"></div>
+  <div class="hero-shade"></div>
+  <div class="leaves" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="hero-in">
-    <img class="hero-icon" src="assets/img/icon.png" alt="Primal Tag icon" width="96" height="96">
-    <h1>Primal Tag</h1>
-    <p class="tag">Be the ape. Run on your knuckles, climb anything, swing through the trees and tag everyone.</p>
+    <div class="pill live" id="livePill" hidden><span class="dot"></span><span id="liveText">Players online now</span></div>
+    <img class="hero-icon" src="assets/img/icon.png" alt="Primal Tag icon" width="108" height="108">
+    <h1 class="title">PRIMAL&nbsp;TAG</h1>
+    <p class="tag">Be the ape. Knuckle-run, climb anything, swing through the trees and tag everyone, with friends anywhere in the world.</p>
     <div class="cta">
-      <a class="btn big" href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk">Download for Android</a>
+      <a class="btn big glow" href="#download">Download free</a>
       <a class="btn ghost big" href="#about">See what it is</a>
     </div>
-    <p class="fine">Version 0.5.3 · free · no account, no ads</p>
+    <div class="platforms">
+      <span>📱 Android</span><span>💻 Windows</span><span>🥽 Meta Quest</span><span>📷 Webcam mode</span>
+    </div>
   </div>
+  <a class="scroll-hint" href="#about" aria-label="Scroll down"></a>
 </section>
 
+<!-- STATS -->
+<section class="stats reveal">
+  <div><b>9</b><span>game modes</span></div>
+  <div><b>8</b><span>worlds</span></div>
+  <div><b>3</b><span>devices, one match</span></div>
+  <div><b>0</b><span>accounts or ads</span></div>
+</section>
+
+<!-- ABOUT -->
 <section id="about" class="wrap">
-  <h2>What is Primal Tag?</h2>
-  <div class="split">
+  <div class="split reveal">
     <div>
-      <p>Primal Tag is a 3D tag game where every player is an ape. There's no joystick-sprint button. You move the way an ape does: knuckle-running across the ground, pulling yourself up walls hand over hand, grabbing ledges, swinging from vine to vine and slapping whoever is in reach.</p>
-      <p>Each round drops you into a world full of trees, treehouse decks, rope bridges and things that want to eat you. Play against smart bots right away, or join friends on the same Wi-Fi. Earn Primal Coins as you play and spend them on furs, hats and other looks for your ape.</p>
-      <ul class="facts">
-        <li><b>9</b> game modes, from classic tag to a 4 v 4 team battle</li>
-        <li><b>8</b> worlds, including one big open world that joins them all</li>
-        <li><b>3</b> ways to play: phone, PC and Meta Quest VR, all in one match</li>
-        <li>Bots fill empty spots so a game is always ready</li>
+      <p class="kicker">What is it?</p>
+      <h2>Tag, but you're an ape.</h2>
+      <p>There's no sprint button. You move the way an ape does: knuckle-running across the ground, pulling yourself up walls hand over hand, grabbing ledges, swinging from vine to vine and slapping whoever is in reach.</p>
+      <p>Every round drops you into a world full of trees, treehouse decks, rope bridges and things that want to eat you. Play smart bots straight away, join friends online with a code, or play on the same Wi-Fi. Earn Primal Coins as you play and dress your ape in furs, hats and trails.</p>
+      <ul class="ticks">
+        <li>Online lobbies with join codes and 4-digit PINs</li>
+        <li>Phones, PCs and Quest headsets in the same match</li>
+        <li>Bots fill empty spots, so a game is always ready</li>
+        <li>Runs smoothly on budget phones with Auto graphics</li>
       </ul>
     </div>
-    <figure class="shot"><img src="assets/img/outfits.jpg" alt="Apes in different furs and outfits gathered in the jungle" loading="lazy"><figcaption>Every ape can wear its own fur and gear.</figcaption></figure>
+    <figure class="shot tilt"><img src="assets/img/outfits.jpg" alt="Apes in different furs and outfits gathered in the jungle" loading="lazy"><figcaption>Every ape can wear its own fur and gear.</figcaption></figure>
   </div>
 </section>
 
+<!-- MODES -->
 <section id="modes" class="wrap">
-  <h2>Game modes</h2>
-  <p class="lead">Pick a mode before you start, or vote on one in a lobby. Bananas and sticks lie around in every mode, so you can always throw something.</p>
+  <div class="head reveal">
+    <p class="kicker">Game modes</p>
+    <h2>Nine ways to play</h2>
+    <p class="lead">Bananas and sticks lie around in every mode, so you can always throw something. Step on a peel and down you go.</p>
+  </div>
   <div class="cards">
-    <article class="card"><img src="assets/img/ctb-action.jpg" alt="Capture the Banana Tree team fight" loading="lazy"><div><h3>Capture the Banana Tree</h3><p>4 v 4. Sneak into the enemy camp, steal their golden bananas and carry them back to your tree. Throw bananas and swing sticks to knock raiders over. Bots split into attackers and defenders.</p></div></article>
-    <article class="card"><img src="assets/img/hero.jpg" alt="Classic tag in Canopy Grove" loading="lazy"><div><h3>Classic Tag</h3><p>One ape is IT. Tag someone to pass it on. Simple, fast and loud.</p></div></article>
-    <article class="card"><img src="assets/img/jungle-ring.jpg" alt="An ape running through the jungle" loading="lazy"><div><h3>Infection</h3><p>Tagged apes join the IT team. The hunters grow every minute. Survive to the end!</p></div></article>
-    <article class="card"><img src="assets/img/swamp.jpg" alt="Swamp trees and walkways" loading="lazy"><div><h3>Freeze Tag</h3><p>Tagged apes freeze in place. Touch a frozen friend to thaw them before IT gets everyone.</p></div></article>
-    <article class="card"><img src="assets/img/banana-grab.jpg" alt="An ape grabbing bananas" loading="lazy"><div><h3>Banana Grab</h3><p>Collect bananas lying around for points. If IT tags you, half of yours spill out. IT changes every 40 seconds.</p></div></article>
-    <article class="card"><img src="assets/img/bomb.jpg" alt="An ape holding the banana bomb" loading="lazy"><div><h3>Banana Bomb</h3><p>Pass the fizzing banana bomb with a tag before the fuse runs out. Blow up and you're out. Last ape standing wins.</p></div></article>
-    <article class="card"><img src="assets/img/crown.jpg" alt="The crown keeper wearing the crown" loading="lazy"><div><h3>Crown Keeper</h3><p>Wear the crown to score every second. Everyone hunts the keeper: touch or slap them to steal it.</p></div></article>
-    <article class="card"><img src="assets/img/lava-flood.jpg" alt="Lava flooding the jungle floor" loading="lazy"><div><h3>Floor is Lava</h3><p>Lava floods in, drains and comes back higher each wave. Touch it and you're out. Climb high and knock rivals off their perch. Best of 3.</p></div></article>
-    <article class="card"><img src="assets/img/emotes.jpg" alt="Ape emotes: wave, chest beat, hoot" loading="lazy"><div><h3>Free Roam</h3><p>No IT, no clock. Explore, swing the vines and hang out. High-five another ape to become friends, and use emotes to wave, beat your chest or hoot.</p></div></article>
+    <article class="card reveal feature"><div class="img"><img src="assets/img/ctb-action.jpg" alt="Capture the Banana Tree team fight" loading="lazy"><span class="badge">Team 4 v 4</span></div><div class="body"><h3>Capture the Banana Tree</h3><p>Sneak into the enemy camp, steal their golden bananas and carry them back to your tree. Throw bananas and swing sticks to knock raiders over. Bots split into attackers and defenders.</p></div></article>
+    <article class="card reveal"><div class="img"><img src="assets/img/hero.jpg" alt="Classic tag in Canopy Grove" loading="lazy"></div><div class="body"><h3>Classic Tag</h3><p>One ape is IT. Tag someone to pass it on. Simple, fast and loud.</p></div></article>
+    <article class="card reveal"><div class="img"><img src="assets/img/jungle-ring.jpg" alt="An ape running through the jungle" loading="lazy"></div><div class="body"><h3>Infection</h3><p>Tagged apes join the IT team. The hunters grow every minute. Survive to the end!</p></div></article>
+    <article class="card reveal"><div class="img"><img src="assets/img/swamp.jpg" alt="Swamp trees and walkways" loading="lazy"></div><div class="body"><h3>Freeze Tag</h3><p>Tagged apes freeze in place. Touch a frozen friend to thaw them before IT gets everyone.</p></div></article>
+    <article class="card reveal"><div class="img"><img src="assets/img/banana-grab.jpg" alt="An ape grabbing bananas" loading="lazy"></div><div class="body"><h3>Banana Grab</h3><p>Collect bananas for points. If IT tags you, half of yours spill out. IT changes every 40 seconds.</p></div></article>
+    <article class="card reveal"><div class="img"><img src="assets/img/bomb.jpg" alt="An ape holding the banana bomb" loading="lazy"></div><div class="body"><h3>Banana Bomb</h3><p>Pass the fizzing banana bomb with a tag before the fuse runs out. Blow up and you're out.</p></div></article>
+    <article class="card reveal"><div class="img"><img src="assets/img/crown.jpg" alt="The crown keeper wearing the crown" loading="lazy"></div><div class="body"><h3>Crown Keeper</h3><p>Wear the crown to score every second. Everyone hunts the keeper: touch or slap them to steal it.</p></div></article>
+    <article class="card reveal"><div class="img"><img src="assets/img/lava-flood.jpg" alt="Lava flooding the jungle floor" loading="lazy"><span class="badge hot">Last ape wins</span></div><div class="body"><h3>Floor is Lava</h3><p>Lava floods in, drains and comes back higher every wave. Touch it and you're out. Climb high and knock rivals off their perch.</p></div></article>
+    <article class="card reveal"><div class="img"><img src="assets/img/emotes.jpg" alt="Ape emotes: wave, chest beat, hoot" loading="lazy"><span class="badge cool">Chill</span></div><div class="body"><h3>Free Roam</h3><p>No IT, no clock. Explore, swing the vines and hang out. High-five another ape to become friends. Wave, beat your chest or hoot.</p></div></article>
   </div>
 </section>
 
-<section id="worlds" class="wrap">
-  <h2>Worlds</h2>
-  <p class="lead">Every world has its own climbing routes, hazards and hiding spots. Every wall can be climbed and every platform can be reached.</p>
-  <div class="worlds">
-    <figure class="shot"><img src="assets/img/hero.jpg" alt="Canopy Grove" loading="lazy"><figcaption><b>Canopy Grove.</b> Treehouses, rope bridges and giant mushrooms. Watch out for the killer plants.</figcaption></figure>
-    <figure class="shot"><img src="assets/img/gator.jpg" alt="Bayou Swamp with a gator" loading="lazy"><figcaption><b>Bayou Swamp.</b> Mossy trees over dark water, and gators that growl and snap at anything that splashes in.</figcaption></figure>
-    <figure class="shot"><img src="assets/img/glacier.jpg" alt="Glacier Caves" loading="lazy"><figcaption><b>Glacier Caves.</b> Ice cliffs and snowy ledges. Slippery footing, long falls.</figcaption></figure>
-    <figure class="shot"><img src="assets/img/lava-isles.jpg" alt="Lava Isles" loading="lazy"><figcaption><b>Lava Isles.</b> Rock islands in a sea of glowing lava.</figcaption></figure>
-    <figure class="shot"><img src="assets/img/frostline.jpg" alt="Frostline Station" loading="lazy"><figcaption><b>Frostline Station.</b> A frozen outpost of crates, towers and walkways.</figcaption></figure>
-    <figure class="shot"><img src="assets/img/cloud.jpg" alt="Cloud Kingdom" loading="lazy"><figcaption><b>Cloud Kingdom.</b> Floating platforms high above the ground. Don't look down.</figcaption></figure>
-    <figure class="shot"><img src="assets/img/caves.jpg" alt="Crystal Caves" loading="lazy"><figcaption><b>Crystal Caves.</b> Glowing crystals, canyons, tunnels and wooden scaffolds to climb.</figcaption></figure>
-    <figure class="shot"><img src="assets/img/island.jpg" alt="Open world island from the air" loading="lazy"><figcaption><b>Open World.</b> One big island that joins every biome, with beaches, shallow water and a ring of huge vine-swing jungle trees.</figcaption></figure>
+<!-- WORLDS -->
+<section id="worlds" class="band">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kicker">Worlds</p>
+      <h2>Eight places to climb</h2>
+      <p class="lead">Every wall can be climbed and every platform can be reached. Swipe or scroll through them.</p>
+    </div>
+  </div>
+  <div class="rail" tabindex="0" aria-label="Worlds">
+    <figure class="world"><img src="assets/img/hero.jpg" alt="Canopy Grove" loading="lazy"><figcaption><b>Canopy Grove</b>Treehouses, rope bridges, giant mushrooms and killer plants.</figcaption></figure>
+    <figure class="world"><img src="assets/img/gator.jpg" alt="Bayou Swamp with a gator" loading="lazy"><figcaption><b>Bayou Swamp</b>Mossy trees over dark water, with gators that growl and snap.</figcaption></figure>
+    <figure class="world"><img src="assets/img/glacier.jpg" alt="Glacier Caves" loading="lazy"><figcaption><b>Glacier Caves</b>Ice cliffs and snowy ledges. Long falls.</figcaption></figure>
+    <figure class="world"><img src="assets/img/lava-isles.jpg" alt="Lava Isles" loading="lazy"><figcaption><b>Lava Isles</b>Rock islands in a sea of glowing lava.</figcaption></figure>
+    <figure class="world"><img src="assets/img/frostline.jpg" alt="Frostline Station" loading="lazy"><figcaption><b>Frostline Station</b>A frozen outpost of crates, towers and walkways.</figcaption></figure>
+    <figure class="world"><img src="assets/img/cloud.jpg" alt="Cloud Kingdom" loading="lazy"><figcaption><b>Cloud Kingdom</b>Floating platforms high above the ground.</figcaption></figure>
+    <figure class="world"><img src="assets/img/caves.jpg" alt="Crystal Caves" loading="lazy"><figcaption><b>Crystal Caves</b>Glowing crystals, canyons, tunnels and scaffolds.</figcaption></figure>
+    <figure class="world"><img src="assets/img/island.jpg" alt="Open world island from the air" loading="lazy"><figcaption><b>Open World</b>One big island that joins every biome, ringed by huge vine-swing trees.</figcaption></figure>
   </div>
 </section>
 
+<!-- MOVES -->
 <section id="moves" class="wrap">
-  <h2>Move like an ape</h2>
-  <div class="split rev">
-    <div class="mini-gallery">
+  <div class="split rev reveal">
+    <div class="mosaic">
       <img src="assets/img/fp-slap.jpg" alt="First person view of a slap" loading="lazy">
       <img src="assets/img/vine-swing.jpg" alt="An ape swinging on a vine" loading="lazy">
       <img src="assets/img/fp-throw.jpg" alt="First person banana throw" loading="lazy">
       <img src="assets/img/fp-punch.jpg" alt="Punch with both arms" loading="lazy">
     </div>
     <div>
-      <ul class="moves">
-        <li><b>Knuckle-run</b> on all fours, and jump to cover big gaps.</li>
-        <li><b>Climb any wall</b> hand over hand, then grab ledges and pull yourself up.</li>
-        <li><b>Swing on vines</b> Tarzan-style. Fingers grip the vine one by one.</li>
-        <li><b>Slap and punch</b> with each arm: left click for the left arm, right click for the right.</li>
-        <li><b>Throw</b> bananas and sticks. A banana peel on the ground makes anyone who steps on it slip and fall.</li>
-        <li><b>First or third person.</b> In first person you see your own arms and hands. Free-look with Alt or C.</li>
+      <p class="kicker">Moves</p>
+      <h2>Move like an ape</h2>
+      <ul class="feat">
+        <li><span>🦍</span><div><b>Knuckle-run</b> on all fours and leap big gaps. Tap jump right after landing to chain-jump.</div></li>
+        <li><span>🧗</span><div><b>Climb any wall</b> hand over hand, grab ledges and pull yourself up.</div></li>
+        <li><span>🌿</span><div><b>Swing on vines</b> Tarzan-style. Fingers grip the vine one by one.</div></li>
+        <li><span>✋</span><div><b>Slap and punch</b> with each arm on its own button.</div></li>
+        <li><span>🍌</span><div><b>Throw</b> bananas and sticks. Peels on the ground trip anyone who steps on them.</div></li>
+        <li><span>👀</span><div><b>First or third person.</b> In first person you see your own arms and hands.</div></li>
       </ul>
     </div>
   </div>
 </section>
 
-<section id="store" class="wrap">
-  <h2>Coins, store and cosmetics</h2>
-  <div class="split">
-    <div>
-      <p>Every match pays out Primal Coins and XP: more for tags, wins and survival. Level up and spend coins in the store on furs, hats, face gear and trails. Furs come in lots of patterns, from tiger stripes to zebra and gold.</p>
-      <p>Everything in the store is bought with coins you earn by playing. There's nothing to buy with real money.</p>
+<!-- ONLINE -->
+<section id="online" class="band glowband">
+  <div class="wrap">
+    <div class="split reveal">
+      <div>
+        <p class="kicker">New in 0.5.4</p>
+        <h2>Play online with anyone</h2>
+        <p>Tap <b>🌍 ONLINE</b> on the main menu. It works on mobile data or any Wi-Fi, and phones, PCs and Quest headsets all play together.</p>
+        <ol class="numbered">
+          <li><b>Create a lobby.</b> You're the host. You get a 6-letter join code with a Copy button to send to friends.</li>
+          <li><b>Lock it with a PIN</b> if you want. Add an optional 4-digit PIN so only friends you tell can get in.</li>
+          <li><b>Public or unlisted.</b> Public lobbies show up in everyone's list. Unlisted ones can only be joined with the code.</li>
+          <li><b>Or join one.</b> Type a friend's code (plus PIN), or tap any lobby under "Lobbies open now".</li>
+        </ol>
+        <p class="note">🔒 Games go through a small lobby server, so players never see each other's IP address. PINs are checked by the server and never shown to anyone. No accounts, no chat. Everyone needs the same version (phone and PC 0.5.4, Quest 0.1.6).</p>
+        <p class="note">📶 Same house? The <b>LAN</b> button still finds games on your own Wi-Fi.</p>
+      </div>
+      <div>
+        <div class="lobbies" id="lobbies">
+          <div class="lobbies-head"><span class="dot"></span> Lobbies open now <button id="refresh" type="button" aria-label="Refresh">↻</button></div>
+          <ul id="lobbyList"><li class="muted">Checking the lobby server…</li></ul>
+          <p class="muted small" id="lobbyFoot">Open the game and tap 🌍 ONLINE to join one.</p>
+        </div>
+        <div class="mosaic two">
+          <img src="assets/img/online-list.jpg" alt="The Play Online screen with open lobbies" loading="lazy">
+          <img src="assets/img/online-lobby.jpg" alt="An online lobby with its join code" loading="lazy">
+        </div>
+      </div>
     </div>
-    <div class="mini-gallery two">
+  </div>
+</section>
+
+<!-- STORE -->
+<section id="store" class="wrap">
+  <div class="split reveal">
+    <div>
+      <p class="kicker">Store</p>
+      <h2>Coins, levels and looks</h2>
+      <p>Every match pays out Primal Coins and XP: more for tags, wins and staying alive. Level up and spend coins on furs, hats, face gear and trails. Furs come in all kinds of patterns, from tiger stripes to zebra and gold.</p>
+      <p>Everything is bought with coins you earn by playing. There's nothing to buy with real money.</p>
+    </div>
+    <div class="mosaic two">
       <img src="assets/img/store.jpg" alt="The in-game store" loading="lazy">
       <img src="assets/img/results.jpg" alt="Match results with coins earned" loading="lazy">
     </div>
   </div>
 </section>
 
-<section id="play" class="wrap">
-  <h2>Play on phone, PC or VR</h2>
-  <div class="cards three">
-    <article class="card"><img src="assets/img/touch.jpg" alt="Touch controls on a phone" loading="lazy"><div><h3>Android</h3><p>On-screen touch controls: move stick, look by dragging, and buttons for jump, slap, throw and emotes. Works on phones and tablets.</p></div></article>
-    <article class="card"><img src="assets/img/canopy.jpg" alt="Windows menu" loading="lazy"><div><h3>Windows PC</h3><p>Mouse and keyboard or a gamepad. An optional webcam mode lets you move your real arms to move the ape's arms.</p></div></article>
-    <article class="card"><img src="assets/img/vr-grip.jpg" alt="VR hands gripping" loading="lazy"><div><h3>Meta Quest VR</h3><p>Move by pushing the ground and walls with your hands, Gorilla-style arm locomotion. Play in the same matches as phone and PC players.</p></div></article>
-  </div>
-  <figure class="shot wide"><img src="assets/img/webcam.jpg" alt="Webcam motion controls in first person" loading="lazy"><figcaption>Webcam mode on PC: your own arm movements drive the ape's arms.</figcaption></figure>
-</section>
-
-<section id="multiplayer" class="wrap">
-  <h2>Multiplayer</h2>
-  <div class="split">
-    <div>
-      <h3>Now: play on the same Wi-Fi</h3>
-      <p>Open <b>LAN Play</b>, host a game and pick the world and mode. Everyone else on the same network sees it in the list and taps to join. A phone can host. Phones, PCs and Quest headsets can all play together, and bots fill any empty spots.</p>
-      <h3>Coming soon: online lobbies</h3>
-      <ul class="moves">
-        <li><b>Room codes.</b> Create a game, share its code, and friends anywhere can type it in to join.</li>
-        <li><b>Lobby browser.</b> See open lobbies other players have made and how many apes are in each.</li>
-        <li><b>PIN lock.</b> Protect your lobby with a 4-digit PIN so only your friends get in.</li>
-      </ul>
+<!-- DOWNLOAD -->
+<section id="download" class="band">
+  <div class="wrap">
+    <div class="head reveal center">
+      <p class="kicker">Download</p>
+      <h2>Get Primal Tag free</h2>
+      <p class="lead">Pick your device. Step-by-step install guides are just below.</p>
     </div>
-    <div class="mini-gallery two">
-      <img src="assets/img/lobby-browse.jpg" alt="LAN lobby browser" loading="lazy">
-      <img src="assets/img/lobby-host.jpg" alt="Hosting a LAN lobby" loading="lazy">
+    <div class="dl-grid">
+      <a class="dl reveal" href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk">
+        <span class="ico">📱</span><b>Android</b><span>Phones and tablets · 0.5.4</span><span class="get">Download APK</span>
+      </a>
+      <a class="dl reveal" href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip">
+        <span class="ico">💻</span><b>Windows</b><span>64-bit PC · 0.5.4 · includes webcam mode</span><span class="get">Download ZIP</span>
+      </a>
+      <a class="dl reveal" href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk">
+        <span class="ico">🥽</span><b>Meta Quest</b><span>Quest 2, 3, 3S and Pro · VR 0.1.6</span><span class="get">Download APK</span>
+      </a>
     </div>
   </div>
 </section>
 
+<!-- INSTALL GUIDES -->
+<section id="install" class="wrap">
+  <div class="head reveal">
+    <p class="kicker">How to install</p>
+    <h2>Install and play on every device</h2>
+  </div>
+  <div class="tabs reveal" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="t-android">📱 Android</button>
+    <button role="tab" aria-selected="false" data-tab="t-windows">💻 Windows</button>
+    <button role="tab" aria-selected="false" data-tab="t-quest">🥽 Meta Quest</button>
+    <button role="tab" aria-selected="false" data-tab="t-webcam">📷 Webcam mode</button>
+  </div>
+
+  <div class="panel" id="t-android" role="tabpanel">
+    <div class="split top">
+      <ol class="steps">
+        <li>Open this page on the phone and tap <a href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk"><b>Download APK</b></a>.</li>
+        <li>When it finishes, tap the download (or find <code>PrimalTag.apk</code> in the Files app under Downloads).</li>
+        <li>If Android says installs are blocked, tap <b>Settings</b> and turn on <b>Allow from this source</b> for your browser or Files app, then go back.</li>
+        <li>Tap <b>Install</b>. If Play Protect asks, tap <b>More details → Install anyway</b>.</li>
+        <li>Open <b>Primal Tag</b> from your home screen.</li>
+      </ol>
+      <div class="tipbox">
+        <h4>Good to know</h4>
+        <ul>
+          <li>Needs a 64-bit Android phone (almost every phone from the last several years).</li>
+          <li>To update, install the new APK over the old one. Your coins and outfits stay.</li>
+          <li>Graphics are set to <b>Auto</b>, which keeps budget phones smooth. You can change it in Settings.</li>
+          <li>Touch controls: drag the left side to move, drag the right side to look, and use the JUMP, SLAP L, SLAP R, THROW, CAM and WAVE buttons.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel" id="t-windows" role="tabpanel" hidden>
+    <div class="split top">
+      <ol class="steps">
+        <li>Download <a href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip"><b>PrimalTag-Windows.zip</b></a>.</li>
+        <li>Right-click the zip and choose <b>Extract All…</b>. Keep <code>PrimalTag.exe</code> and <code>PrimalTag.pck</code> together in the same folder.</li>
+        <li>Double-click <code>PrimalTag.exe</code>.</li>
+        <li>If Windows shows "Windows protected your PC", click <b>More info → Run anyway</b>. This happens with any game that isn't from the Microsoft Store.</li>
+        <li>If the firewall asks, click <b>Allow</b> so LAN games work.</li>
+      </ol>
+      <div class="tipbox">
+        <h4>Good to know</h4>
+        <ul>
+          <li>Windows 10 or 11, 64-bit.</li>
+          <li>Mouse and keyboard or an Xbox-style gamepad. See <a href="#controls">Controls</a>.</li>
+          <li>To update, extract the new zip over the old folder.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel" id="t-quest" role="tabpanel" hidden>
+    <div class="split top">
+      <ol class="steps">
+        <li><b>Turn on Developer Mode</b> once: in the Meta Horizon app on your phone, go to <b>Devices → your headset → Headset settings → Developer mode</b> and switch it on. (Meta may ask you to set up a free developer account first.)</li>
+        <li>Download <a href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk"><b>PrimalTag-Quest.apk</b></a> on your PC.</li>
+        <li>Install <b>SideQuest</b> (Advanced Installer) or <b>Meta Quest Developer Hub</b> on the PC and plug the headset in with a USB-C cable.</li>
+        <li>In the headset, tap <b>Allow</b> on the USB debugging prompt (tick "Always allow").</li>
+        <li>Drag the APK onto SideQuest (or use "Install APK" in Developer Hub).</li>
+        <li>In the headset, open <b>Library</b>, switch the filter to <b>Unknown Sources</b>, and start <b>Primal Tag</b>.</li>
+      </ol>
+      <div class="tipbox">
+        <h4>Playing in VR</h4>
+        <ul>
+          <li>No stick walking: put your hands on the ground, walls or branches and push to move. Let go mid-push to leap.</li>
+          <li>Grip near a vine to swing. Touch apes with a moving hand to tag.</li>
+          <li>Hold the trigger, swing your arm and let go to throw.</li>
+          <li>Right stick turns. Press it to reset your height. Left menu button pauses.</li>
+          <li>Emotes: X wave, Y chest beat, A hoot, B wave.</li>
+          <li>Play in a clear space inside your boundary.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel" id="t-webcam" role="tabpanel" hidden>
+    <div class="split top">
+      <ol class="steps">
+        <li>Install the Windows version (it already includes webcam mode) and plug in a webcam.</li>
+        <li>In the main menu, set <b>Controls</b> to <b>Webcam</b>, then click the <b>📷</b> button. A tracker page opens in your browser.</li>
+        <li>Allow the camera. Stand back so your head, shoulders and both hands are in view.</li>
+        <li>Keep the game and the browser page both on screen (side by side), and start a match.</li>
+        <li>Press <b>Space</b> any time to re-centre.</li>
+      </ol>
+      <div class="tipbox">
+        <h4>How to move</h4>
+        <ul>
+          <li>Slap your hands down toward the ground and push to hop forward.</li>
+          <li>Make a fist near a vine to swing on it.</li>
+          <li>Swing a hand into apes to tag them.</li>
+          <li>Fist, swing, then open your hand to throw.</li>
+          <li>Turn with the mouse or a small turn of your head.</li>
+          <li>The camera picture stays on your computer. Tracking runs in your own browser.</li>
+        </ul>
+      </div>
+    </div>
+    <figure class="shot slim"><img src="assets/img/webcam.jpg" alt="Webcam motion controls in first person" loading="lazy"><figcaption>Your real arm movements drive the ape's arms.</figcaption></figure>
+  </div>
+</section>
+
+<!-- CONTROLS -->
+<section id="controls" class="wrap">
+  <div class="head reveal">
+    <p class="kicker">Controls</p>
+    <h2>Cheat sheet</h2>
+  </div>
+  <div class="table-wrap reveal">
+    <table>
+      <thead><tr><th>Action</th><th>Keyboard + mouse</th><th>Gamepad</th><th>Phone</th><th>Quest</th></tr></thead>
+      <tbody>
+        <tr><td>Move</td><td>W A S D</td><td>Left stick</td><td>Drag left side</td><td>Push with your hands</td></tr>
+        <tr><td>Look</td><td>Mouse</td><td>Right stick</td><td>Drag right side</td><td>Your head · right stick turns</td></tr>
+        <tr><td>Jump</td><td>Space</td><td>A</td><td>JUMP</td><td>Push off and let go</td></tr>
+        <tr><td>Slap left / right</td><td>Left / right click (or Q / E)</td><td>X / B or bumpers</td><td>SLAP L / SLAP R</td><td>Swing a hand</td></tr>
+        <tr><td>Throw</td><td>R or middle click</td><td>Right trigger</td><td>THROW</td><td>Hold trigger, swing, release</td></tr>
+        <tr><td>First / third person</td><td>V</td><td>Y</td><td>CAM</td><td>Always first person</td></tr>
+        <tr><td>Free look</td><td>Hold Alt or C</td><td>Press right stick</td><td>–</td><td>–</td></tr>
+        <tr><td>Emotes</td><td>1 wave · 2 chest beat · 3 hoot</td><td>D-pad up · left · right</td><td>WAVE</td><td>X · Y · A · B</td></tr>
+        <tr><td>Scores</td><td>Hold Tab</td><td>Back</td><td>–</td><td>Wrist panel</td></tr>
+        <tr><td>Pause</td><td>Esc or P</td><td>Start</td><td>II</td><td>Left menu button</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- GALLERY -->
 <section id="gallery" class="wrap">
-  <h2>Screenshots and artwork</h2>
-  <p class="lead">Straight from the game. Tap any picture to see it bigger.</p>
-  <div class="gallery">
+  <div class="head reveal">
+    <p class="kicker">Gallery</p>
+    <h2>Screenshots and artwork</h2>
+    <p class="lead">Straight from the game. Tap any picture to see it big.</p>
+  </div>
+  <div class="masonry">
     <img src="assets/img/ctb-base.jpg" alt="Your team's banana tree" loading="lazy">
     <img src="assets/img/lava-player.jpg" alt="Escaping the lava" loading="lazy">
+    <img src="assets/img/art-fingers.jpg" alt="Finger grip poses" loading="lazy">
     <img src="assets/img/killer-plant.jpg" alt="Killer plants" loading="lazy">
     <img src="assets/img/caves-inside.jpg" alt="Crystal Caves scaffolds" loading="lazy">
-    <img src="assets/img/vr-reach.jpg" alt="Reaching in VR" loading="lazy">
-    <img src="assets/img/art-fingers.jpg" alt="Finger grip poses" loading="lazy">
     <img src="assets/img/art-climb.jpg" alt="Climbing poses" loading="lazy">
+    <img src="assets/img/vr-reach.jpg" alt="Reaching in VR" loading="lazy">
+    <img src="assets/img/touch.jpg" alt="Touch controls on a phone" loading="lazy">
     <img src="assets/img/art-moves.jpg" alt="Throw, slip and fall poses" loading="lazy">
+    <img src="assets/img/vr-grip.jpg" alt="VR hands gripping" loading="lazy">
     <img src="assets/img/art-slaps.jpg" alt="Left and right slaps" loading="lazy">
+    <img src="assets/img/lobby-host.jpg" alt="Hosting a LAN lobby" loading="lazy">
     <img src="assets/img/art-punch.jpg" alt="Punch poses" loading="lazy">
     <img src="assets/img/art-gator.jpg" alt="Gator animation poses" loading="lazy">
     <img src="assets/img/art-plant.jpg" alt="Killer plant animations" loading="lazy">
+    <img src="assets/img/furs.jpg" alt="Apes in different furs" loading="lazy">
   </div>
 </section>
 
-<section id="download" class="wrap dl">
-  <h2>Download</h2>
-  <a class="btn big" href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk">Download Primal Tag for Android (0.5.3)</a>
-  <ol class="steps">
-    <li>Open this page on the phone and tap the button above.</li>
-    <li>Open the downloaded <code>PrimalTag.apk</code>.</li>
-    <li>If Android asks, allow installs from your browser or Files app ("Install unknown apps").</li>
-    <li>Tap Install. New versions install over the old one and keep your coins.</li>
-  </ol>
-  <p class="fine">Needs a 64-bit Android phone. Windows and Quest builds aren't public yet.</p>
+<!-- FAQ -->
+<section id="faq" class="wrap">
+  <div class="head reveal"><p class="kicker">FAQ</p><h2>Questions</h2></div>
+  <div class="faq reveal">
+    <details><summary>Is it free?</summary><p>Yes. No ads, no accounts and nothing to buy with real money.</p></details>
+    <details><summary>Can phone, PC and VR players play together?</summary><p>Yes, online or on the same Wi-Fi, as long as everyone has the latest version.</p></details>
+    <details><summary>My friend can't find my lobby.</summary><p>Check you're both on the newest version, then send them the join code. Unlisted lobbies don't show in the list, and locked ones need the PIN.</p></details>
+    <details><summary>Is it safe for kids?</summary><p>There's no chat and no accounts. Online games go through the lobby server, so players never see each other's IP address. PIN-lock your lobby to play only with friends.</p></details>
+    <details><summary>It's laggy on my phone.</summary><p>Make sure Graphics is set to Auto or Low in Settings, and close other apps. Version 0.5.3 and later run much smoother on budget phones.</p></details>
+    <details><summary>Will updating erase my coins?</summary><p>No. Install the new version over the old one and everything stays.</p></details>
+  </div>
 </section>
 
-<footer class="wrap foot">
-  <h3>Credits</h3>
-  <p>Made with <a href="https://godotengine.org">Godot 4</a>. Apes, worlds and animations were made for the game, except:</p>
-  <ul>
-    <li>Jungle trees: "Realistic Jungle Tree (Avatar)" by Garecra, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (Sketchfab), simplified for the game.</li>
-    <li>Killer plant: "Cartoon flesh-eating plant with animations" by Jungle Jim, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (Sketchfab), simplified for the game.</li>
-    <li>Swamp props: "Swamp Remake" pack by EmacEArt, used under its license.</li>
-  </ul>
-  <p class="fine">© 2026 Primal Tag</p>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top"><img src="assets/img/icon.png" alt="" width="34" height="34"><span>Primal Tag</span></a>
+        <p class="muted">A 3D ape tag game for Android, Windows and Meta Quest. Made with <a href="https://godotengine.org">Godot 4</a>.</p>
+      </div>
+      <div>
+        <h4>Credits</h4>
+        <ul class="muted">
+          <li>Jungle trees: "Realistic Jungle Tree (Avatar)" by Garecra, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (Sketchfab), simplified for the game.</li>
+          <li>Killer plant: "Cartoon flesh-eating plant with animations" by Jungle Jim, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (Sketchfab), simplified for the game.</li>
+          <li>Swamp props: "Swamp Remake" pack by EmacEArt, used under its license.</li>
+          <li>Everything else was made for the game.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="muted small">© 2026 Primal Tag</p>
+  </div>
 </footer>
 
-<div id="lightbox" hidden><img alt=""></div>
-<script>
-const lb=document.getElementById('lightbox'),lbi=lb.querySelector('img');
-document.querySelectorAll('main img, section img').forEach(i=>{if(i.classList.contains('hero-icon'))return;i.addEventListener('click',()=>{lbi.src=i.src;lbi.alt=i.alt;lb.hidden=false;});});
-lb.addEventListener('click',()=>{lb.hidden=true;lbi.src='';});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.hidden=true;});
-</script>
+<div id="lightbox" hidden><img alt=""><p></p></div>
+<script src="assets/site.js" defer></script>
 </body>
 </html>
