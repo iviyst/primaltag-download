@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <img src="assets/img/furs.jpg" width="49%" alt="Apes in different furs">
-  <img src="assets/img/ctb-action.jpg" width="49%" alt="Capture the Banana Tree">
+  <img src="assets/img/furs.jpg" width="49%" alt="Six apes in different furs and hats in Canopy Grove">
+  <img src="assets/img/outfits.jpg" width="49%" alt="A chase across the open world">
 </p>
 
 ## What is it?
@@ -167,6 +167,12 @@ Games go through a small lobby server, so players never see each other's IP addr
 ## Screenshots
 
 <p>
+  <img src="assets/img/vine-swing.jpg" width="32%" alt="Swinging on a vine in the open world">
+  <img src="assets/img/action-plant.jpg" width="32%" alt="Climbing past a killer plant">
+  <img src="assets/img/action-climb.jpg" width="32%" alt="Climbing a wall in Canopy Grove">
+  <img src="assets/img/ctb-action.jpg" width="32%" alt="Capture the Banana Tree">
+  <img src="assets/img/action-mushroom.jpg" width="32%" alt="Leaping off a giant mushroom">
+  <img src="assets/img/action-chase.jpg" width="32%" alt="IT closing in">
   <img src="assets/img/island.jpg" width="32%" alt="Open World">
   <img src="assets/img/gator.jpg" width="32%" alt="Bayou Swamp">
   <img src="assets/img/caves.jpg" width="32%" alt="Crystal Caves">
