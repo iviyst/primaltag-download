@@ -28,7 +28,12 @@ Primal Tag is a 3D tag game where every player is an ape. You move like one: knu
 
 ## What's new
 
-**0.5.8 (latest)**
+**0.5.9 · VR 0.1.10 (latest)**
+- 🎩 Every hat, face item, back item and fur refitted to the ape: no floating, oversized or inside-out items, metals shine, capes drape.
+- 🛒 New store: real item pictures, clear Wearing / Owned / Buy / Locked cards, drag to turn your ape, Take off button, fits tablets and phones.
+- 🌋 Lava Isles has causeways you can run along. Glacier, Cloud Kingdom and Crystal Caves have new lighting and colours.
+
+**0.5.8**
 - 📱 Menus are much easier to read on phones: bigger text, solid panels, and long screens scroll. PLAY, ONLINE, LAN and STORE sit at the top of the phone menu.
 
 **0.5.7 · VR 0.1.9**
@@ -59,9 +64,9 @@ See the full list on the website's Updates section.
 
 | Device | File | Version |
 |---|---|---|
-| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.8 |
-| 💻 Windows 10/11 (64-bit), includes webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.8 |
-| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.9 |
+| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.9 |
+| 💻 Windows 10/11 (64-bit), includes webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.9 |
+| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.10 |
 
 Everyone in an online or LAN game needs the same version. Only download from this page: Primal Protection only lets these official files play online.
 
