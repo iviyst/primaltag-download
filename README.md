@@ -4,6 +4,7 @@
 
 
 <p align="center">
+  <b><i>Why swing through blocky 1995 graphics when you can swing through 2026?</i></b><br>
   <b>Be the ape.</b> Knuckle-run, climb anything, swing through the trees and tag everyone, with friends anywhere in the world.<br>
   <a href="https://iviyst.github.io/primaltag-download/"><b>🌐 Website</b></a> ·
   <a href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk"><b>📱 Android</b></a> ·
@@ -28,7 +29,10 @@ Primal Tag is a 3D tag game where every player is an ape. You move like one: knu
 
 ## What's new
 
-**0.5.10 · VR 0.1.11 (latest)**
+**0.5.11 · VR 0.1.12 (latest)**
+- 🦍 Furs no longer spill onto the chin and fingers.
+
+**0.5.10 · VR 0.1.11**
 - ⚡ Pause → Main menu is instant. 👆 The store scrolls with your finger. 📱 Tablets: menus and the store fill big screens.
 
 **0.5.9 · VR 0.1.10**
@@ -67,9 +71,9 @@ See the full list on the website's Updates section.
 
 | Device | File | Version |
 |---|---|---|
-| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.10 |
-| 💻 Windows 10/11 (64-bit), includes webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.10 |
-| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.11 |
+| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.11 |
+| 💻 Windows 10/11 (64-bit), includes webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.11 |
+| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.12 |
 
 Everyone in an online or LAN game needs the same version. Only download from this page: Primal Protection only lets these official files play online.
 

@@ -269,3 +269,10 @@ details p{color:var(--mute);margin:8px 0 0}
 .ticks li::before{content:"✔";position:absolute;left:0;color:#2fe0a8;font-weight:800}
 .pp-shots{display:grid;gap:16px;align-self:center}
 .pp-shots img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+
+/* hero punchline */
+.punch{font-family:inherit;font-weight:900;font-size:clamp(1.25rem,3vw,2rem);line-height:1.2;max-width:760px;margin:0 0 14px;
+  color:#ffd23f;text-shadow:0 3px 16px rgba(0,0,0,.75)}
+.mosaic.three{grid-template-columns:1fr 1fr 1fr}
+@media (max-width:700px){.mosaic.three{grid-template-columns:1fr}}
+.mosaic.phones img{aspect-ratio:20/9}
