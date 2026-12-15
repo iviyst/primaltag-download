@@ -1,33 +1,33 @@
 {
   "_about": "Read by the game to offer updates and to check that a copy is an official download. Add each new release's hashes; keep the old ones.",
   "android": {
-    "version": "0.5.11",
-    "build": 26,
+    "version": "0.5.12",
+    "build": 27,
     "url": "https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk",
     "hotfix": false,
     "notes": [
-      "Furs no longer spill onto the chin and fingers",
-      "Store pictures updated to match"
+      "Tablets: menus and pictures fit the screen again (Galaxy Tab S10+ and other big screens).",
+      "New loading screen with a banana progress bar, and much faster start-up on phones and tablets."
     ]
   },
   "windows": {
-    "version": "0.5.11",
-    "build": 26,
+    "version": "0.5.12",
+    "build": 27,
     "url": "https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip",
     "hotfix": false,
     "notes": [
-      "Furs no longer spill onto the chin and fingers",
-      "Store pictures updated to match"
+      "Tablets: menus and pictures fit the screen again (Galaxy Tab S10+ and other big screens).",
+      "New loading screen with a banana progress bar, and much faster start-up on phones and tablets."
     ]
   },
   "quest": {
-    "version": "0.1.12",
-    "build": 13,
+    "version": "0.1.13",
+    "build": 14,
     "url": "https://github.com/iviyst/primaltag-download#-meta-quest",
     "hotfix": false,
     "notes": [
-      "Furs no longer spill onto the chin and fingers",
-      "Store pictures updated to match"
+      "Matches phone and PC 0.5.12 for crossplay.",
+      "New loading screen."
     ]
   },
   "official": {
@@ -36,27 +36,31 @@
       "7d162f8f12d1823c7fbe3b82b4c73fef6a0eeb2cb4c4b0aba6d9fa39c0cf4949",
       "dd840ad6d4961082a216c020ef34aa23f5c13b57fca61c3792891cbb187ed225",
       "f799286d6aa588e72879405d596af13410bf031af131a33fa54c82c67a3a37e1",
-      "2a97c0d7aaba7c554f39db67bcd0d241c7d22cd4ebe835778ec4c5b18d62541a"
+      "2a97c0d7aaba7c554f39db67bcd0d241c7d22cd4ebe835778ec4c5b18d62541a",
+      "a9cc70af6ae8ddc1c3606dbba4c4c1cb46295b3dd9fc8dfd10cb09d8ffe22438"
     ],
     "quest": [
       "56403bc932927453292ab9a3e31999fed375e72ad71503a5f0de72da0f6cb4f9",
       "b5112c8b2bd36c40ff9ab2e1460d0afd230e50265bf6d9e4bc64c63aeef90824",
       "0ffe488f691faeaace3b11a9aec4b6341a32e9f875410eb4c47120fc717f0ff9",
-      "201a7a0d7a6ba1f5377bbae4f4b0d760c8dd6185a6365bbb0f0b0fd9a6b1f91e"
+      "201a7a0d7a6ba1f5377bbae4f4b0d760c8dd6185a6365bbb0f0b0fd9a6b1f91e",
+      "aef0cd71b364d6a6aca8b76ade696c003984d414dfacb5381b5ab40dc7a6cd77"
     ],
     "windows_pck": [
       "86c81a02a3fb843194e3061e8a361ad2b6a1d60b6960333bf99338973463e751",
       "d2609c95b6ea5ba25c119ed3c9486106d9b08ce140c5c733e4ea13497e0472dd",
       "c8f0463dbfdd29d78381f5b5196b24751d2d17716540bbe8c49fc13889eca258",
       "9d669efe630031289ad56b1db028bfc7fd3fdeee6cb6bf961ecdd6e7a2fe04ec",
-      "bc3323d044222c4361a6dbd0163c10f36b3a9f1c72b7f9ca74aca7990039e9df"
+      "bc3323d044222c4361a6dbd0163c10f36b3a9f1c72b7f9ca74aca7990039e9df",
+      "c3e79511595ec39fc270c8a5fc0a1c5f652e634d3a0027d37c9d81a15f81d860"
     ],
     "windows_exe": [
       "034cf5d6053ec1245ecc06e86b24f9ec05a6a298ce53a4f3c7621ef63abc0908",
       "80bec60c0c26fa93536cefdd0f25449f990dfbfb6bdabe0ee6faf451a188dc23",
       "9f122eb7a616bc5342efc7d6e13c4345e071ae2dfcd680aac0a571c6660cb4c1",
       "676b42fd5c3cd35cb1b398b0308d3e458de739a29409eb2a53fa19fac238f582",
-      "64e2cebb060ff41333d08e852765881dab407866e3af98981bff1d5958909bbe"
+      "64e2cebb060ff41333d08e852765881dab407866e3af98981bff1d5958909bbe",
+      "a4293efe5fd3abc1aa3b88439ab0e8c9ac7933f4799b3dc73ae7c1a7f62abb0c"
     ]
   }
 }
