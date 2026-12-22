@@ -137,7 +137,9 @@ Already have an older version? Install the new one right over it. **Never uninst
 
 ### 🌐 Meta Quest without Developer Mode
 
-1. In the headset, open the **Browser** and go to **iviyst.github.io/primaltag-download/play**.
+<img src="assets/img/qr-play.png" width="260" alt="QR code for iviyst.github.io/primaltag-download/play">
+
+1. On Quest 3 or 3S (system version 2.9 or newer), scan this code with the headset's **QR code scanner**. On any Quest, you can also open the **Browser** and go to **iviyst.github.io/primaltag-download/play**.
 2. Wait for it to load. The first time is about 70 MB.
 3. Press **ENTER VR** and allow it if the headset asks.
 4. To pause, click the left stick.

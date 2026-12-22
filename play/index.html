@@ -22,6 +22,17 @@ html, body { margin: 0; height: 100%; background: #0b1f17; color: #e8f5ea; overf
 #tip { background: rgba(6, 20, 14, .92); border-radius: 12px; padding: 12px 16px; font-size: 17px; line-height: 1.4; margin: 0; }
 #tip:empty { display: none; }
 a { color: #ffd23f; }
+#start { position: fixed; inset: 0; z-index: 6; width: 100%; border: 0; padding: 24px; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px; background: rgba(6, 20, 14, .72); color: #e8f5ea; font: 500 20px/1.4 system-ui, "Segoe UI", Roboto, sans-serif; }
+#start[hidden] { display: none; }
+#start img { width: min(440px, 60vw); height: auto; }
+#start b { font-size: 40px; line-height: 1; font-weight: 800; color: #14231b; background: #ffd23f; border-radius: 18px; padding: 28px 48px; }
+#start:hover b { background: #ffe07a; }
+#start:focus-visible { outline: 6px solid #2fe0a8; outline-offset: -10px; }
+[hidden] { display: none !important; }
+.go { display: inline-block; font: 800 22px/1.2 system-ui, "Segoe UI", Roboto, sans-serif; color: #14231b; background: #ffd23f; border: 0; border-radius: 14px; padding: 18px 28px; text-decoration: none; cursor: pointer; }
+.go.alt { background: #1d3d2c; color: #e8f5ea; font-size: 18px; }
+#phone { display: flex; flex-direction: column; gap: 14px; align-items: center; }
+#phone[hidden] { display: none; }
 </style>
 <link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
@@ -34,7 +45,17 @@ a { color: #ffd23f; }
   <div id="track"><div id="fill"></div></div>
   <p id="msg" role="status">Loading…</p>
   <p class="small">The first visit downloads the whole game, so it can take a minute or two. When it's ready, press ENTER VR.</p>
+  <div id="phone" hidden>
+    <a class="go" href="https://www.oculus.com/open_url/?url=https%3A%2F%2Fiviyst.github.io%2Fprimaltag-download%2Fplay%2F">Send to my Meta Quest</a>
+    <a class="go alt" href="../#download">Get the Android app</a>
+    <button class="go alt" type="button" id="anyway">Load it here anyway</button>
+  </div>
 </div>
+<button id="start" type="button" hidden>
+  <img src="../assets/img/logo.png" alt="Primal Tag">
+  <b id="startlabel">ENTER VR</b>
+  <span id="startnote"></span>
+</button>
 <div id="bar">
   <p id="tip" role="status"></p>
   <button id="enter" type="button" hidden>ENTER VR</button>
@@ -83,15 +104,45 @@ a { color: #ffd23f; }
 	const bar = document.getElementById('bar');
 	const enter = document.getElementById('enter');
 	const tip = document.getElementById('tip');
-	const phone = /Android|iPhone|iPad/i.test(navigator.userAgent) && !/OculusBrowser|Quest/i.test(navigator.userAgent);
-	window.ptReady = function (vr) {
+	const phone = /Android|iPhone|iPad/i.test(navigator.userAgent) && !/OculusBrowser|Quest|Pico|Wolvic|\bVR\b/i.test(navigator.userAgent);
+	window.ptPhone = phone;
+	const start = document.getElementById('start');
+	const full = document.createElement('button');
+	full.type = 'button'; full.className = 'go alt'; full.textContent = 'Full screen'; full.hidden = true; bar.append(full);
+	let flat = false;
+	// Fill the whole screen. Esc stays the game's pause key where the browser allows it (hold Esc to leave full screen).
+	async function fillScreen() {
+		const el = document.documentElement, ask = el.requestFullscreen || el.webkitRequestFullscreen;
+		if (!ask || document.fullscreenElement) return;
+		try {
+			await ask.call(el, { navigationUI: 'hide' });
+			if (navigator.keyboard && navigator.keyboard.lock) navigator.keyboard.lock(['Escape']).catch(() => {});
+			if (screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(() => {});
+		} catch (e) { console.warn('Full screen was refused', e); }
+	}
+	document.addEventListener('fullscreenchange', () => {
+		if (!flat) return;
+		full.hidden = !!document.fullscreenElement;
+		bar.style.display = full.hidden ? 'none' : 'flex';
+		tip.textContent = '';
+	});
+	full.addEventListener('click', () => { fillScreen(); document.getElementById('canvas').focus(); });
+	start.addEventListener('click', () => {
+		start.hidden = true;
+		if (flat) { fillScreen(); document.getElementById('canvas').focus(); return; }
 		bar.style.display = 'flex';
+		enter.click();
+	});
+	window.ptReady = function (vr) {
 		enter.hidden = !vr;
 		enter.disabled = false;
-		if (vr) tip.textContent = '';
-		else if (phone) tip.innerHTML = 'This page is for VR headsets. On a phone, <a href="../">get the Android app</a>.';
-		else tip.innerHTML = 'No VR headset found. Open this page in the <b>Meta Quest browser</b> for VR, or play here with a keyboard and mouse.';
-		if (!vr) setTimeout(() => { bar.style.display = 'none'; }, 9000);
+		flat = !vr;
+		document.getElementById('startlabel').textContent = vr ? 'ENTER VR' : 'PLAY FULL SCREEN';
+		document.getElementById('startnote').textContent = vr ? 'Press anywhere to start'
+			: phone ? 'No VR headset found, and touch controls are only in the Android app.'
+			: 'No VR headset found, so you play with a keyboard and mouse.';
+		start.hidden = false;
+		start.focus();
 	};
 	window.ptVRStarted = function () { bar.style.display = 'none'; };
 	window.ptVREnded = function () { bar.style.display = 'flex'; enter.disabled = false; tip.textContent = 'Press ENTER VR to jump back in.'; };
@@ -116,13 +167,21 @@ a { color: #ffd23f; }
 	const missing = Engine.getMissingFeatures({ threads: false });
 	if (missing.length) { fail('this browser is missing ' + missing.join(', ')); return; }
 	const engine = new Engine({"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":58607820,"index.wasm":51495195},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4});
-	engine.startGame({
+	const go = () => engine.startGame({
 		onProgress(now, total) {
 			if (!total) return;
 			fill.style.width = (100 * now / total).toFixed(1) + '%';
 			msg.textContent = now < total ? `Downloading ${(now / 1048576).toFixed(0)} of ${(total / 1048576).toFixed(0)} MB` : 'Starting the game…';
 		},
 	}).then(() => load.remove(), fail);
+	// a phone that scanned the code: offer to pass the page on to the headset before downloading the whole game
+	if (window.ptPhone) {
+		const box = document.getElementById('phone'), track = document.getElementById('track'), small = document.querySelector('#load .small');
+		box.hidden = false; track.hidden = true;
+		msg.textContent = 'This is the VR version of Primal Tag';
+		small.textContent = 'Send it to your headset, or scan the code with the headset itself.';
+		document.getElementById('anyway').addEventListener('click', () => { box.hidden = true; track.hidden = false; small.textContent = ''; msg.textContent = 'Loading…'; go(); });
+	} else go();
 }());
 </script>
 </body>
