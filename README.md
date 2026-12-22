@@ -29,7 +29,10 @@ Primal Tag is a 3D tag game where every player is an ape. You move like one: knu
 
 ## What's new
 
-**0.5.14 · VR 0.1.14 (latest)**
+**0.5.15 · VR 0.1.15 (latest)**
+- ⚡ **Quick Play:** one tap on the Play Online screen joins the busiest open public game, no code or PIN. If nobody is playing, it starts a public game others can join.
+
+**0.5.14 · VR 0.1.14**
 - 📷 Webcam mode works: the Controls option is back in the main menu. 🎥 On PC the game opens its own camera window and shows your picture in the menu. 🖥️ The PC menu scrolls, so Quit isn't cut off.
 
 **0.5.13 · VR 0.1.14**
@@ -80,9 +83,9 @@ See the full list on the website's Updates section.
 
 | Device | File | Version |
 |---|---|---|
-| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.14 |
-| 💻 Windows 10/11 (64-bit), includes webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.14 |
-| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.14 |
+| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.15 |
+| 💻 Windows 10/11 (64-bit), includes webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.15 |
+| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.15 |
 
 Everyone in an online or LAN game needs the same version. Only download from this page: Primal Protection only lets these official files play online.
 
@@ -152,6 +155,7 @@ Slap your hands down and push to hop, make a fist near a vine to swing, swing a 
 1. Tap **🌍 ONLINE** on the main menu.
 2. **Create a lobby** to host. Copy the 6-letter join code and send it to friends. Add a 4-digit PIN if you want it locked, and choose public or unlisted.
 3. Or **join**: type a friend's code (and PIN), or tap a lobby under **Lobbies open now**.
+4. Just want to play? Tap **⚡ Quick Play**. It puts you in a public game with no code or PIN, or starts one others can join.
 
 Games go through a small lobby server, so players never see each other's IP address. PINs are checked by the server and never shown to anyone. For games on the same Wi-Fi, use the **📶 LAN** button.
 
