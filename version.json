@@ -30,6 +30,15 @@
       "Tap any open lobby to jump straight in"
     ]
   },
+  "web": {
+    "version": "0.5.15",
+    "build": 1,
+    "url": "https://iviyst.github.io/primaltag-download/play/",
+    "hotfix": false,
+    "notes": [
+      "First browser version"
+    ]
+  },
   "official": {
     "android": [
       "6e9ab80e07a8934b1313fc05ea4637092530e76adac4a30e37305634859679d8",
@@ -72,6 +81,9 @@
       "f23c477e9c0024f7eea8f1dc9568b1df56e01fe45aed2d1f8c6be6610e6c0e0f",
       "95db30ba1448a98ba2a2658ee5c4056c920a5d146de8fd9e2719e404dcd1e9e5",
       "6381a853a59ac46ef73e30da686f64c64477320f4837693a894f4adf1ec74159"
+    ],
+    "web_pck": [
+      "14cbb4c171af30a0b20b2466620f60c3e89a88fbd93d8e2156fde3953889038d"
     ]
   }
 }

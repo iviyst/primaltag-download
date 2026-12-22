@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primal Tag VR in your browser</title>
+<meta name="description" content="Play Primal Tag in VR straight from the Meta Quest browser. Nothing to install, no developer mode.">
+<style>
+html, body { margin: 0; height: 100%; background: #0b1f17; color: #e8f5ea; overflow: hidden; font-family: system-ui, "Segoe UI", Roboto, sans-serif; }
+#canvas { display: block; outline: none; touch-action: none; }
+#load { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; background: #0b1f17; text-align: center; padding: 24px; box-sizing: border-box; }
+#load img { width: min(560px, 80vw); height: auto; }
+#track { width: min(520px, 80vw); height: 18px; border-radius: 9px; background: #06140e; overflow: hidden; }
+#fill { height: 100%; width: 0; background: #ffd23f; border-radius: 9px; }
+#msg { font-size: 22px; margin: 0; }
+.small { font-size: 17px; color: #a9c7b4; margin: 0; max-width: 34em; line-height: 1.45; }
+#bar { position: fixed; z-index: 5; right: 28px; bottom: 28px; display: none; flex-direction: column; align-items: flex-end; gap: 12px; max-width: min(460px, calc(100vw - 56px)); }
+#enter { font: 800 34px/1 system-ui, "Segoe UI", Roboto, sans-serif; color: #14231b; background: #ffd23f; border: 0; border-radius: 18px; padding: 28px 44px; cursor: pointer; }
+#enter:hover { background: #ffe07a; }
+#enter:focus-visible { outline: 4px solid #2fe0a8; outline-offset: 4px; }
+#enter[disabled] { opacity: .6; cursor: default; }
+#tip { background: rgba(6, 20, 14, .92); border-radius: 12px; padding: 12px 16px; font-size: 17px; line-height: 1.4; margin: 0; }
+#tip:empty { display: none; }
+a { color: #ffd23f; }
+</style>
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+
+</head>
+<body>
+<canvas id="canvas" tabindex="0">Your browser can't show the game.</canvas>
+<div id="load">
+  <img src="../assets/img/logo.png" alt="Primal Tag">
+  <div id="track"><div id="fill"></div></div>
+  <p id="msg" role="status">Loading…</p>
+  <p class="small">The first visit downloads the whole game, so it can take a minute or two. When it's ready, press ENTER VR.</p>
+</div>
+<div id="bar">
+  <p id="tip" role="status"></p>
+  <button id="enter" type="button" hidden>ENTER VR</button>
+</div>
+<noscript>Primal Tag needs JavaScript.</noscript>
+<!-- WebXR Layers polyfill by Meta, Apache License 2.0 (only used by browsers without WebXR Layers) -->
+<script src="webxr-layers-polyfill.min.js"></script>
+<script>
+// Small helpers the engine doesn't have: the VR session (for controller rumble), foveated rendering, and sound that
+// starts with the ENTER VR press.
+(function () {
+	if (navigator.xr && window.WebXRLayersPolyfill && !(window.XRWebGLBinding && XRWebGLBinding.prototype.createProjectionLayer)) { try { new WebXRLayersPolyfill(); } catch (e) { console.warn(e); } }
+	let session = null;
+	const audio = [];
+	if (navigator.xr && navigator.xr.requestSession) {
+		const ask = navigator.xr.requestSession.bind(navigator.xr);
+		navigator.xr.requestSession = async function (mode, opts) {
+			const s = await ask(mode, opts);
+			session = s;
+			// before the engine frees the headset's pictures, the game must stop drawing to them (else it crashes)
+			s.addEventListener('end', () => { session = null; if (window.ptLeaving) window.ptLeaving(); });
+			return s;
+		};
+	}
+	if (window.XRWebGLBinding && XRWebGLBinding.prototype.createProjectionLayer) {
+		const make = XRWebGLBinding.prototype.createProjectionLayer;
+		XRWebGLBinding.prototype.createProjectionLayer = function (opts) {
+			const layer = make.call(this, opts);
+			try { layer.fixedFoveation = 1; } catch (e) { /* not on this headset */ }
+			return layer;
+		};
+	}
+	if (window.AudioContext) {
+		const Ctx = window.AudioContext;
+		window.AudioContext = class extends Ctx { constructor(...a) { super(...a); audio.push(this); } };
+	}
+	window.ptBuzz = function (side, amp, ms) {
+		if (!session) return;
+		for (const src of session.inputSources) {
+			if (src.handedness !== (side === 0 ? 'left' : 'right') || !src.gamepad) continue;
+			const h = src.gamepad.hapticActuators && src.gamepad.hapticActuators[0];
+			if (h && h.pulse) h.pulse(amp, ms).catch(() => {});
+		}
+	};
+
+	const bar = document.getElementById('bar');
+	const enter = document.getElementById('enter');
+	const tip = document.getElementById('tip');
+	const phone = /Android|iPhone|iPad/i.test(navigator.userAgent) && !/OculusBrowser|Quest/i.test(navigator.userAgent);
+	window.ptReady = function (vr) {
+		bar.style.display = 'flex';
+		enter.hidden = !vr;
+		enter.disabled = false;
+		if (vr) tip.textContent = '';
+		else if (phone) tip.innerHTML = 'This page is for VR headsets. On a phone, <a href="../">get the Android app</a>.';
+		else tip.innerHTML = 'No VR headset found. Open this page in the <b>Meta Quest browser</b> for VR, or play here with a keyboard and mouse.';
+		if (!vr) setTimeout(() => { bar.style.display = 'none'; }, 9000);
+	};
+	window.ptVRStarted = function () { bar.style.display = 'none'; };
+	window.ptVREnded = function () { bar.style.display = 'flex'; enter.disabled = false; tip.textContent = 'Press ENTER VR to jump back in.'; };
+	window.ptVRFailed = function (why) {
+		bar.style.display = 'flex'; enter.disabled = false;
+		tip.textContent = "VR didn't start. Allow VR for this site when the browser asks, then press ENTER VR again. (" + why + ')';
+	};
+	enter.addEventListener('click', () => {
+		enter.disabled = true;
+		tip.textContent = 'Starting VR…';
+		audio.forEach((c) => c.resume().catch(() => {}));
+		if (window.ptEnterVR) window.ptEnterVR();
+	});
+	document.addEventListener('pointerdown', () => audio.forEach((c) => c.state === 'suspended' && c.resume().catch(() => {})));
+}());
+</script>
+<script src="index.js"></script>
+<script>
+(function () {
+	const load = document.getElementById('load'), fill = document.getElementById('fill'), msg = document.getElementById('msg');
+	const fail = (e) => { console.error(e); msg.textContent = "The game couldn't start: " + (e && e.message ? e.message : e) + '. Reload the page to try again.'; };
+	const missing = Engine.getMissingFeatures({ threads: false });
+	if (missing.length) { fail('this browser is missing ' + missing.join(', ')); return; }
+	const engine = new Engine({"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":58607820,"index.wasm":51495195},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4});
+	engine.startGame({
+		onProgress(now, total) {
+			if (!total) return;
+			fill.style.width = (100 * now / total).toFixed(1) + '%';
+			msg.textContent = now < total ? `Downloading ${(now / 1048576).toFixed(0)} of ${(total / 1048576).toFixed(0)} MB` : 'Starting the game…';
+		},
+	}).then(() => load.remove(), fail);
+}());
+</script>
+</body>
+</html>
+

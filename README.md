@@ -9,7 +9,8 @@
   <a href="https://iviyst.github.io/primaltag-download/"><b>🌐 Website</b></a> ·
   <a href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk"><b>📱 Android</b></a> ·
   <a href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip"><b>💻 Windows</b></a> ·
-  <a href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk"><b>🥽 Meta Quest</b></a>
+  <a href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk"><b>🥽 Meta Quest</b></a> ·
+  <a href="https://iviyst.github.io/primaltag-download/play/"><b>🌐 Quest browser</b></a>
 </p>
 
 <p align="center">
@@ -28,6 +29,9 @@ Primal Tag is a 3D tag game where every player is an ape. You move like one: knu
 - **Store:** earn Primal Coins by playing and spend them on furs, hats, face gear and trails. No real-money purchases, no ads, no accounts.
 
 ## What's new
+
+**Browser version for Quest (new)**
+- 🌐 No Developer Mode needed: open [iviyst.github.io/primaltag-download/play](https://iviyst.github.io/primaltag-download/play/) in the headset's browser and press **ENTER VR**.
 
 **0.5.15 · VR 0.1.15 (latest)**
 - ⚡ **Quick Play:** one tap on the Play Online screen joins the busiest open public game, no code or PIN. If nobody is playing, it starts a public game others can join.
@@ -86,6 +90,7 @@ See the full list on the website's Updates section.
 | 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.15 |
 | 💻 Windows 10/11 (64-bit), includes webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.15 |
 | 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.15 |
+| 🌐 Meta Quest browser, no Developer Mode | [Play now](https://iviyst.github.io/primaltag-download/play/) | 0.5.15 |
 
 Everyone in an online or LAN game needs the same version. Only download from this page: Primal Protection only lets these official files play online.
 
@@ -129,6 +134,15 @@ Already have an older version? Install the new one right over it. **Never uninst
 6. If the firewall asks, click **Allow** so LAN games work.
 
 **Updating:** the game tells you when a new version is out. Click **Update now**, then extract the new zip into the same folder and choose **Replace the files**. Your coins stay.
+
+### 🌐 Meta Quest without Developer Mode
+
+1. In the headset, open the **Browser** and go to **iviyst.github.io/primaltag-download/play**.
+2. Wait for it to load. The first time is about 70 MB.
+3. Press **ENTER VR** and allow it if the headset asks.
+4. To pause, click the left stick.
+
+Graphics are simpler, and there's no same-Wi-Fi (LAN) play. Coins are saved in that browser, separate from the app, and clearing the browser's data erases them.
 
 ### 🥽 Meta Quest
 
