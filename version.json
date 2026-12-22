@@ -1,23 +1,23 @@
 {
   "_about": "Read by the game to offer updates and to check that a copy is an official download. Add each new release's hashes; keep the old ones.",
   "android": {
-    "version": "0.5.13",
-    "build": 28,
+    "version": "0.5.14",
+    "build": 29,
     "url": "https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk",
     "hotfix": false,
     "notes": [
-      "No more see-through holes in the apes when they jump or swing.",
-      "First person: your own shoulders and arms no longer look hollow or broken."
+      "Webcam mode works: the Controls option is back in the main menu.",
+      "PC: the game opens its own camera window and shows your camera picture in the menu. The menu scrolls so Quit is never cut off."
     ]
   },
   "windows": {
-    "version": "0.5.13",
-    "build": 28,
+    "version": "0.5.14",
+    "build": 29,
     "url": "https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip",
     "hotfix": false,
     "notes": [
-      "No more see-through holes in the apes when they jump or swing.",
-      "First person: your own shoulders and arms no longer look hollow or broken."
+      "Webcam mode works: the Controls option is back in the main menu.",
+      "PC: the game opens its own camera window and shows your camera picture in the menu. The menu scrolls so Quit is never cut off."
     ]
   },
   "quest": {
