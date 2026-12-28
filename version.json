@@ -1,47 +1,43 @@
 {
   "_about": "Read by the game to offer updates and to check that a copy is an official download. Add each new release's hashes; keep the old ones.",
   "android": {
-    "version": "0.5.17",
-    "build": 32,
+    "version": "0.5.18",
+    "build": 33,
     "url": "https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk",
     "hotfix": false,
     "notes": [
-      "👻 New horror mode, Primal Fear: get out of a dark temple while the Howler listens for you",
-      "🌿 Every map looks new: real rock, moss, snow and plants",
-      "🔊 New sounds, bananas, crown, bomb and war drum"
+      "🧱 Walls are solid again: you can't see or slip through them, on any map",
+      "🎩 51 store items have new, better models"
     ]
   },
   "windows": {
-    "version": "0.5.17",
-    "build": 32,
+    "version": "0.5.18",
+    "build": 33,
     "url": "https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip",
     "hotfix": false,
     "notes": [
-      "👻 New horror mode, Primal Fear: get out of a dark temple while the Howler listens for you",
-      "🌿 Every map looks new: real rock, moss, snow and plants",
-      "🔊 New sounds, bananas, crown, bomb and war drum"
+      "🧱 Walls are solid again: you can't see or slip through them, on any map",
+      "🎩 51 store items have new, better models"
     ]
   },
   "quest": {
-    "version": "0.1.17",
-    "build": 18,
+    "version": "0.1.18",
+    "build": 19,
     "url": "https://github.com/iviyst/primaltag-download#-meta-quest",
     "hotfix": false,
     "notes": [
-      "👻 New horror mode, Primal Fear: get out of a dark temple while the Howler listens for you",
-      "🌿 Every map looks new: real rock, moss, snow and plants",
-      "🔊 New sounds, bananas, crown, bomb and war drum"
+      "🧱 Walls are solid again: you can't see or slip through them, on any map",
+      "🎩 51 store items have new, better models"
     ]
   },
   "web": {
-    "version": "0.5.17",
-    "build": 3,
+    "version": "0.5.18",
+    "build": 4,
     "url": "https://iviyst.github.io/primaltag-download/play/",
     "hotfix": false,
     "notes": [
-      "👻 New horror mode, Primal Fear: get out of a dark temple while the Howler listens for you",
-      "🌿 Every map looks new: real rock, moss, snow and plants",
-      "🔊 New sounds, bananas, crown, bomb and war drum"
+      "🧱 Walls are solid again: you can't see or slip through them, on any map",
+      "🎩 51 store items have new, better models"
     ]
   },
   "official": {
@@ -56,7 +52,8 @@
       "a631138251fb3da31e7c13a4da9b2bb7f0b4f56274a5e5f4908f25af6a9ced43",
       "3e2f7da4e71005d298090d992f31693a04e5122642eb182cdea35035f07426a9",
       "f53207a1620652afc5e1a78c9add19917fd51bf9589e60c45b5bda1541364333",
-      "ef935434f4e6a59002add8d7f25fb920868d13874c1fb5fd38d87eea99f9d9fb"
+      "ef935434f4e6a59002add8d7f25fb920868d13874c1fb5fd38d87eea99f9d9fb",
+      "5e6df9fdfd63d30d20f9674fec4b885f138b85d943a405cb06fd37eb874e4927"
     ],
     "quest": [
       "56403bc932927453292ab9a3e31999fed375e72ad71503a5f0de72da0f6cb4f9",
@@ -67,7 +64,8 @@
       "45ebe126309955b164c725be89830e7f2962b47ebd709ac5cea761b912058837",
       "78086e12ce3c1a1cdce0339606edea5fbab13d657d223489e3671ebe2370ce96",
       "709433d3027bae71bd16906e3ebd39bdc0b0e57baaf6e9b3984f85f5c1d21cb6",
-      "72d4d762374b885ffea15c8b8666b62a29b170d897db91a2391b653dd2134985"
+      "72d4d762374b885ffea15c8b8666b62a29b170d897db91a2391b653dd2134985",
+      "7454c4800b904863f73c8ac6e540f80abd8d98ce2de7c4c4af236f883daf073c"
     ],
     "windows_pck": [
       "86c81a02a3fb843194e3061e8a361ad2b6a1d60b6960333bf99338973463e751",
@@ -80,7 +78,8 @@
       "8d1371279538d80d26ca978856394f7fc519ca32485e85b05d6e3fb6c7202c06",
       "ba346f4c3e01083f3c301e453fc89ea2eb2922dd2fb5c8cba6fff27156f4b1b8",
       "b28e8ceb43d3d1a72c7622720f19399d1d890083ef46b6a9c443f1b24d65db7f",
-      "b445e8fd1624aab632da45603a01a2b5bec8b472d75fa6ef9029f2eb7a8badca"
+      "b445e8fd1624aab632da45603a01a2b5bec8b472d75fa6ef9029f2eb7a8badca",
+      "0d5f4cf7ab49f0198cac0bd4bbe70df6f112e3e7ee814f75d0ccc9bc8387d84e"
     ],
     "windows_exe": [
       "034cf5d6053ec1245ecc06e86b24f9ec05a6a298ce53a4f3c7621ef63abc0908",
@@ -93,12 +92,14 @@
       "95db30ba1448a98ba2a2658ee5c4056c920a5d146de8fd9e2719e404dcd1e9e5",
       "6381a853a59ac46ef73e30da686f64c64477320f4837693a894f4adf1ec74159",
       "7f49dccb5b40afb92ca27a328f7e8732c40c68f42e269bc96efa1ec72ae43b56",
-      "597963e5f70fafce63e3193b16d67e950981095a1c068e7efe1f1ac6ce2390ce"
+      "597963e5f70fafce63e3193b16d67e950981095a1c068e7efe1f1ac6ce2390ce",
+      "6394bde1be5ad2dab8d9b1ebf05551574529941b5d8c27b29a5a18f88c5db93b"
     ],
     "web_pck": [
       "14cbb4c171af30a0b20b2466620f60c3e89a88fbd93d8e2156fde3953889038d",
       "a37b70953a9f37d839850b2fa7c90ab64b6aebf7d0b756ee2a9ba75d3a574ed0",
-      "ec01dbd4ebc25d662594b12beecd4bdcc7c88c75a8743cf0931190d81a0f6b48"
+      "ec01dbd4ebc25d662594b12beecd4bdcc7c88c75a8743cf0931190d81a0f6b48",
+      "24017a434f388515c85655684b74edcce6d4a0996b4c63471fc9e80d8ddf0161"
     ]
   }
 }
