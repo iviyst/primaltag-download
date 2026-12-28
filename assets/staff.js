@@ -38,7 +38,15 @@
       </details>`).join("") || `<p class="muted">No applications${apps.length ? " match" : " yet"}.</p>`;
   }
   async function load() {
-    try { apps = (await call("/apply/list")).apps; draw(); }
+    try {
+      apps = [];
+      for (let before = 0, page; ; before = apps[apps.length - 1].id) {        // every page, newest first
+        page = await call("/apply/list" + (before ? "?before=" + before : ""));
+        apps.push(...page.apps);
+        if (!page.more || !page.apps.length) break;
+      }
+      draw();
+    }
     catch (e) { $("#list").innerHTML = `<p class="muted">${e.message === "key" ? "That key didn't work." : "Couldn't reach the server."}</p>`; }
   }
   $("#keyForm").addEventListener("submit", (e) => {
