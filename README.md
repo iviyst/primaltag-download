@@ -22,7 +22,7 @@
 
 Primal Tag is a 3D tag game where every player is an ape. You move like one: knuckle-running, climbing walls hand over hand, grabbing ledges, swinging from vines and slapping whoever is in reach. Play bots right away, join friends online with a code, or play on the same Wi-Fi. Phones, PCs and Quest headsets all play in the same match.
 
-- **9 modes:** Capture the Banana Tree (4 v 4), Classic Tag, Infection, Freeze Tag, Banana Grab, Banana Bomb, Crown Keeper, Floor is Lava and Free Roam
+- **10 modes:** Primal Eclipse (new), Capture the Banana Tree (4 v 4), Classic Tag, Infection, Freeze Tag, Banana Grab, Banana Bomb, Crown Keeper, Floor is Lava and Free Roam
 - **8 worlds:** Canopy Grove, Bayou Swamp, Glacier Caves, Lava Isles, Frostline Station, Cloud Kingdom, Crystal Caves and one big Open World
 - **Online lobbies:** share a 6-letter join code, lock it with a 4-digit PIN, or pick a lobby from the list
 - **Primal Protection anti-cheat:** built in, so online and LAN games stay fair
@@ -30,10 +30,17 @@ Primal Tag is a 3D tag game where every player is an ape. You move like one: knu
 
 ## What's new
 
-**Browser version for Quest (new)**
+**Browser version for Quest**
 - 🌐 No Developer Mode needed: open [iviyst.github.io/primaltag-download/play](https://iviyst.github.io/primaltag-download/play/) in the headset's browser and press **ENTER VR**.
 
-**0.5.15 · VR 0.1.15 (latest)**
+**0.5.16 · VR 0.1.16 (latest)**
+- 🌗 **New mode, Primal Eclipse:** two tribes, war drums and a sky that swaps hunter and hunted.
+- 🥽 **New VR movement**, built on Gorilla Tag's own open-source locomotion: run, leap and climb with your arms. The menu no longer sticks to your head while paused.
+- 💻 **PC:** full screen (F11), a loading picture instead of a frozen window, graphics that adjust to your PC, and **Play in VR headset** for SteamVR and Quest Link.
+- ⚡ Much smoother on every device. 🍌 Proper overhand throws. 🦍 Better ape model and light. 📦 Smaller downloads.
+- Everyone in a match needs 0.5.16.
+
+**0.5.15 · VR 0.1.15**
 - ⚡ **Quick Play:** one tap on the Play Online screen joins the busiest open public game, no code or PIN. If nobody is playing, it starts a public game others can join.
 
 **0.5.14 · VR 0.1.14**
@@ -87,10 +94,10 @@ See the full list on the website's Updates section.
 
 | Device | File | Version |
 |---|---|---|
-| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.15 |
-| 💻 Windows 10/11 (64-bit), includes webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.15 |
-| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.15 |
-| 🌐 Meta Quest browser, no Developer Mode | [Play now](https://iviyst.github.io/primaltag-download/play/) | 0.5.15 |
+| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.16 |
+| 💻 Windows 10/11 (64-bit), includes PC VR and webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.16 |
+| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.16 |
+| 🌐 Meta Quest browser, no Developer Mode | [Play now](https://iviyst.github.io/primaltag-download/play/) | 0.5.16 |
 
 Everyone in an online or LAN game needs the same version. Only download from this page: Primal Protection only lets these official files play online.
 
@@ -115,7 +122,7 @@ Already have an older version? Install the new one right over it. **Never uninst
 ### 📱 Android
 
 1. On the phone, delete any old `PrimalTag.apk` from your Downloads folder.
-2. Open the [Android download](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) on the phone and wait until it finishes (about 80 MB, so use Wi-Fi).
+2. Open the [Android download](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) on the phone and wait until it finishes (about 65 MB, so use Wi-Fi).
 3. Tap the finished download (or open **Files → Downloads** and tap `PrimalTag.apk`).
 4. If Android blocks it, tap **Settings** and turn on **Allow from this source** for your browser or Files app, then go back.
 5. Tap **Install** (or **Update**). If Play Protect asks, tap **More details → Install anyway**.
@@ -140,7 +147,7 @@ Already have an older version? Install the new one right over it. **Never uninst
 <img src="assets/img/qr-play.png" width="260" alt="QR code for iviyst.github.io/primaltag-download/play">
 
 1. On Quest 3 or 3S (system version 2.9 or newer), scan this code with the headset's **QR code scanner**. On any Quest, you can also open the **Browser** and go to **iviyst.github.io/primaltag-download/play**.
-2. Wait for it to load. The first time is about 70 MB.
+2. Wait for it to load. The first time is about 90 MB.
 3. Press **ENTER VR** and allow it if the headset asks.
 4. To pause, click the left stick.
 
@@ -213,6 +220,7 @@ More on the [website](https://iviyst.github.io/primaltag-download/).
 
 - Jungle trees: "Realistic Jungle Tree (Avatar)" by Garecra, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (Sketchfab), simplified for the game.
 - Killer plant: "Cartoon flesh-eating plant with animations" by Jungle Jim, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (Sketchfab), simplified for the game.
+- VR movement: [GorillaLocomotion](https://github.com/Another-Axiom/GorillaLocomotion) by Another Axiom, [MIT License](licenses/GorillaLocomotion.txt).
 - Swamp props: "Swamp Remake" pack by EmacEArt, used under its license.
 - Made with [Godot 4](https://godotengine.org).
 
