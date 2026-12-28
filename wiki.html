@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primal Tag Wiki: tips, tricks and how everything works</title>
+<meta name="description" content="The Primal Tag wiki: every mode, every world, movement tricks, bananas and sticks, the Howler, war drums, coins and the store, online play, VR, webcam mode and fixes.">
+<meta name="theme-color" content="#0b1a0f">
+<meta property="og:title" content="Primal Tag Wiki">
+<meta property="og:description" content="Every mode, world and trick in Primal Tag, with real numbers from the game.">
+<meta property="og:image" content="https://iviyst.github.io/primaltag-download/assets/img/share-lava.jpg">
+<link rel="icon" href="assets/img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="wiki-page">
+
+<header class="nav solid" id="nav">
+  <a class="brand" href="index.html"><img src="assets/img/icon.png" alt="" width="34" height="34"><span>Primal Tag</span></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="index.html#modes">Modes</a>
+    <a href="index.html#install">Install</a>
+    <a href="wiki.html" aria-current="page">Wiki</a>
+    <a class="btn small" href="index.html#download">Get it free</a>
+  </nav>
+</header>
+
+<section class="wiki-hero">
+  <div class="wrap">
+    <p class="kicker">Primal Tag Wiki</p>
+    <h1>Everything you need to be the best ape in the jungle</h1>
+    <p class="lead">How every mode, world and move works, with the real numbers from the game, plus the tricks good players use. Written for version 0.5.20 and later.</p>
+    <label class="wiki-search"><span>🔎</span><input id="wikiSearch" type="search" placeholder="Search the wiki (try “chain jump”, “Howler” or “PIN”)" autocomplete="off"></label>
+    <p class="muted small" id="searchInfo" hidden></p>
+  </div>
+</section>
+
+<div class="wiki-layout wrap">
+<aside class="wiki-toc" aria-label="Contents">
+  <p class="toc-title">Contents</p>
+  <ol>
+    <li><a href="#start">Getting started</a></li>
+    <li><a href="#movement">Movement</a></li>
+    <li><a href="#combat">Slaps, bananas and sticks</a></li>
+    <li><a href="#modes">Game modes</a>
+      <ol>
+        <li><a href="#m-classic">Classic Tag</a></li>
+        <li><a href="#m-infection">Infection</a></li>
+        <li><a href="#m-freeze">Freeze Tag</a></li>
+        <li><a href="#m-ctb">Capture the Banana Tree</a></li>
+        <li><a href="#m-banana">Banana Grab</a></li>
+        <li><a href="#m-bomb">Banana Bomb</a></li>
+        <li><a href="#m-crown">Crown Keeper</a></li>
+        <li><a href="#m-lava">Floor is Lava</a></li>
+        <li><a href="#m-eclipse">Primal Eclipse</a></li>
+        <li><a href="#m-fear">Primal Fear</a></li>
+        <li><a href="#m-roam">Free Roam</a></li>
+      </ol>
+    </li>
+    <li><a href="#worlds">Worlds</a></li>
+    <li><a href="#hazards">Hazards</a></li>
+    <li><a href="#coins">Coins, levels and the store</a></li>
+    <li><a href="#online">Online and LAN</a></li>
+    <li><a href="#vr">VR guide</a></li>
+    <li><a href="#webcam">Webcam mode</a></li>
+    <li><a href="#graphics">Graphics and speed</a></li>
+    <li><a href="#controls">All controls</a></li>
+    <li><a href="#trouble">Fixing problems</a></li>
+    <li><a href="#tips">Top 20 tips</a></li>
+  </ol>
+</aside>
+
+<main class="wiki-body" id="wikiBody">
+
+<!-- GETTING STARTED -->
+<article class="wiki-sec" id="start">
+  <h2>🌱 Getting started</h2>
+  <p>Primal Tag is a tag game where everyone is an ape. Open the game, and after the Primal Tag logo you land on the main menu with a live match of bots playing behind it.</p>
+  <ol class="steps">
+    <li><b>Pick a name.</b> It shows above your head in every match.</li>
+    <li><b>Pick a mode and a world.</b> The menu explains each mode under the picker. New players should start with <b>Classic Tag</b> in <b>Canopy Grove</b>.</li>
+    <li><b>Choose your bots.</b> You can mix three skills: <b>Rookie</b>, <b>Intermediate</b> and <b>Veteran</b>. Tougher bots pay more coins (×1.5 and ×2.2).</li>
+    <li><b>Press PLAY.</b> A short countdown runs, then go. Most matches last 3 minutes.</li>
+    <li><b>Collect your reward.</b> Every finished match pays Primal Coins and XP, which you spend in the <b>🛒 Store</b>.</li>
+  </ol>
+  <div class="callout">💡 <b>First-match tip:</b> press <b>V</b> (or <b>CAM</b> on a phone) to switch between first and third person. Third person is easier while you learn to climb and swing.</div>
+</article>
+
+<!-- MOVEMENT -->
+<article class="wiki-sec" id="movement">
+  <h2>🦍 Movement</h2>
+  <p>Movement is the most important skill in Primal Tag. A good mover can escape a whole team of hunters.</p>
+  <div class="wiki-grid">
+    <div class="wcard"><h3>Knuckle-run</h3><p>Your top running speed is about <b>6.4 m/s</b>. Every ape, player or bot, runs at the same speed, so you win chases with routes and jumps, not straight lines.</p></div>
+    <div class="wcard"><h3>Chain jump</h3><p>Press jump again within <b>0.2 seconds</b> of landing and you keep your speed and add about <b>15% more</b> each hop, up to a cap. Miss the timing and the bonus fades. This is the fastest way to cross open ground.</p></div>
+    <div class="wcard"><h3>Wall jump</h3><p>Jump at a wall while you're in the air to kick off it. Use it to change direction suddenly or to reach a ledge you'd miss.</p></div>
+    <div class="wcard"><h3>Climb</h3><p>Hold <b>forward into a wall</b> (W, or push the stick) and your ape climbs hand over hand. Every wall in the game can be climbed, and every platform can be reached from at least one side.</p></div>
+    <div class="wcard"><h3>Ledge grab</h3><p>Jump at the edge of a platform or wall top and your ape catches it and pulls itself up. You don't need to jump perfectly high.</p></div>
+    <div class="wcard"><h3>Vine swing</h3><p>Jump into a vine to grab it, swing, and jump again to let go with the swing's speed. In the open world the <b>Vine Ring</b> lets you swing from tree to tree all the way round.</p></div>
+    <div class="wcard"><h3>Bounce pads</h3><p>Giant mushrooms, lily pads and bounce pads launch you high. They're great escape hatches when IT is close.</p></div>
+    <div class="wcard"><h3>Water and ice</h3><p>Wading in water halves your speed and lowers your jump, so stay out of it in a chase. Ice is slippery: plan your stops.</p></div>
+    <div class="wcard"><h3>Creep</h3><p>Hold <b>Shift</b> (or push the stick only a little) to move silently. This matters in <a href="#m-fear">Primal Fear</a>.</p></div>
+  </div>
+  <div class="callout">💡 <b>Pro trick:</b> when IT is right behind you, run at a wall, climb two steps and wall-jump backwards over their head. Bots and new players both lose you for a moment.</div>
+</article>
+
+<!-- COMBAT -->
+<article class="wiki-sec" id="combat">
+  <h2>🍌 Slaps, bananas and sticks</h2>
+  <p>Bananas and sticks are in <b>every mode</b>. In tag modes anyone can hit anyone. In team modes you can't hit your own team.</p>
+  <table class="wtable">
+    <thead><tr><th>Move</th><th>How</th><th>What it does</th></tr></thead>
+    <tbody>
+      <tr><td>Tag</td><td>Touch another ape (about 1.2 m)</td><td>Tags them if you're IT.</td></tr>
+      <tr><td>Slap</td><td>Left or right click, one per arm (reach about 2.2 m)</td><td>IT's slap tags. Anyone else's slap knocks the other ape over for about 1 second.</td></tr>
+      <tr><td>Banana throw</td><td>R, middle click or right trigger</td><td>An overhand throw. A hit makes the ape slip onto its back for about 1.7 s. You carry <b>3</b>, and get one back every <b>2.6 s</b>.</td></tr>
+      <tr><td>Banana peel</td><td>Left behind after a throw</td><td>Stays on the ground for <b>15 s</b>. Anyone who runs over it slips, including you.</td></tr>
+      <tr><td>Stick swing</td><td>Run over a stick to pick it up, then click</td><td>Longer reach than a slap (about 3 m). A hit knocks the ape over for about 1.4 s, with cartoon stars.</td></tr>
+      <tr><td>Stick spear</td><td>Press throw while holding a stick</td><td>Throws it like a spear, faster than a banana. It lands where it falls, and anyone can pick it up again.</td></tr>
+    </tbody>
+  </table>
+  <div class="callout">💡 <b>Aim ahead.</b> Bananas fly in an arc and take time to arrive. Aim where the ape is going, not where it is. Bots lead their throws the same way.</div>
+  <div class="callout">💡 <b>Peel traps.</b> Throw a banana onto a narrow bridge or a ladder top behind you while you run. Whoever chases you slips on the peel.</div>
+</article>
+
+<!-- MODES -->
+<article class="wiki-sec" id="modes">
+  <h2>🎮 Game modes</h2>
+  <p>There are 11 modes. Pick one on the menu, or the host picks it in a lobby.</p>
+
+  <section class="mode" id="m-classic">
+    <h3>Classic Tag</h3>
+    <p class="rule">One ape is IT. Tag someone to pass it on. After a tag, the old IT gets <b>1.5 s</b> of safety, so no instant tag-backs.</p>
+    <ul><li>Points come from tags and from time spent not being IT.</li><li>Stay high. Platforms with one way up are traps, so pick spots with two exits.</li></ul>
+  </section>
+
+  <section class="mode" id="m-infection">
+    <h3>Infection</h3>
+    <p class="rule">Tagged apes join the IT team. One ape starts as IT (two in lobbies of 7 or more). Survive to the end of the clock to win.</p>
+    <ul><li>Tags are worth the most here (25 points).</li><li>Late in the match the hunters surround you. Keep moving between areas instead of hiding in one corner.</li></ul>
+  </section>
+
+  <section class="mode" id="m-freeze">
+    <h3>Freeze Tag</h3>
+    <p class="rule">Tagged apes freeze in place. Touch a frozen friend for about <b>0.7 s</b> to thaw them (+15 points). If every runner is frozen, IT wins. There's about one IT for every four apes.</p>
+    <ul><li>Thaw from the side away from IT, then run in opposite directions.</li><li>As IT, don't camp one frozen ape. Freeze the thawers instead.</li></ul>
+  </section>
+
+  <section class="mode" id="m-ctb">
+    <h3>Capture the Banana Tree</h3>
+    <p class="rule">4 v 4, Sunset against Lagoon. Steal the other team's golden bunch and carry it into the ring round your own tree while yours is at home. First to <b>3 captures</b> wins, or the team ahead after 5 minutes. A banana or stick hit knocks the ape down and sends it back to base. Slipping on a peel only trips you.</p>
+    <ul><li>The carrier drops the bunch when knocked over. Touch your own dropped bunch to send it home.</li><li>Your banana supply refills fully at your own tree.</li><li>Raid from the side, not straight down the middle, just like the attacker bots do.</li><li>Grab a stick on the way in. Its longer reach beats a defender's slap.</li></ul>
+  </section>
+
+  <section class="mode" id="m-banana">
+    <h3>Banana Grab</h3>
+    <p class="rule">Bananas lie all over the map. Each one is worth <b>10 points</b>. A tag from IT knocks half of yours loose. IT changes every <b>40 seconds</b>.</p>
+    <ul><li>Bananas on decks and towers are safer to collect than ones on open ground.</li><li>Watch the clock. Be far from the next IT when it switches.</li></ul>
+  </section>
+
+  <section class="mode" id="m-bomb">
+    <h3>Banana Bomb</h3>
+    <p class="rule">One ape holds a fizzing banana bomb. Tag someone to pass it on before the fuse runs out. When it blows, the holder is out for the round and everyone within 5 m gets knocked flying. Last ape standing wins.</p>
+    <ul><li>When you're not holding it, stay well away from whoever is.</li><li>When you are, chase the ape who is cornered, not the fastest one.</li></ul>
+  </section>
+
+  <section class="mode" id="m-crown">
+    <h3>Crown Keeper</h3>
+    <p class="rule">The keeper wears a gold crown and scores every second, but the crown is heavy, so the keeper runs slower. Touch or slap the keeper to steal it.</p>
+    <ul><li>As keeper, climb. Walls and vines slow down everyone, so the speed gap matters less.</li><li>As a hunter, throw bananas at the keeper. A slipping keeper is easy to rob.</li></ul>
+  </section>
+
+  <section class="mode" id="m-lava">
+    <h3>Floor is Lava</h3>
+    <p class="rule">Lava floods the map, drains, and comes back higher each wave: <b>0.9 m</b> the first time, then <b>2.4 m higher</b> each wave. From wave 6 on it stops draining. Touch it and you're out for the round. Last ape standing wins the round, best of 3.</p>
+    <ul><li>You get a 3-second warning before each wave. Head up as soon as you hear it.</li><li>Don't settle on the highest spot early. Everyone goes there, and slaps knock apes off.</li><li>Killer plants dive underground and gators hide when the lava comes.</li></ul>
+  </section>
+
+  <section class="mode" id="m-eclipse">
+    <h3>Primal Eclipse <span class="tag-new">New</span></h3>
+    <p class="rule">Two tribes, one sky. By day the <b>Sun</b> tribe hunts the <b>Moon</b> tribe, and at night it's the other way round. A tagged ape joins the hunting tribe straight away. The hunted can turn the sky sooner by slapping the <b>4 war drums</b>. When the sky turns, the tribes swap: the hunters become the hunted. Matches last 5 minutes and always start 4 v 4.</p>
+    <table class="wtable small">
+      <tbody>
+        <tr><td>Sky turns by itself</td><td>every 40 s</td></tr>
+        <tr><td>Each drum beat</td><td>+3.6% of the sky. ×1.6 if another ape beat a drum in the last 1.2 s. ×2 if you're the last one left</td></tr>
+        <tr><td>A drum gets tired</td><td>after 9 beats, then rests 13 s</td></tr>
+        <tr><td>Points</td><td>tag 15, beat 2 (3 together), still hunted when the sky turns 10 (40 if you were the last)</td></tr>
+        <tr><td>Total Eclipse</td><td>hunters catch everyone: the round ends and new tribes are shuffled</td></tr>
+      </tbody>
+    </table>
+    <ul><li><b>Drum together.</b> Two apes drumming at once fills the sky 1.6 times faster.</li><li>At 85% you hear warning drums and a heartbeat. The flip knocks over hunters within 6 m of their prey, so stay close to a drum when it's about to turn.</li><li>The moon sliding across the sun is your timer. Look up.</li><li>In VR you beat the drums with your real hands.</li></ul>
+  </section>
+
+  <section class="mode" id="m-fear">
+    <h3>Primal Fear <span class="tag-new">New</span></h3>
+    <p class="rule">You're shut in the <b>Sunken Temple</b> at night with the <b>Howler</b>. Find the Sun Stones, set them on the altar in the courtyard, and escape through the gate. Up to 8 apes work together against one monster. There's no blood or gore, but it is scary.</p>
+    <ol class="steps">
+      <li><b>Find the stones.</b> You need 4 to 7, depending on how many players there are. Three glow at a time, in treasure rooms on three floors.</li>
+      <li><b>Carry one at a time.</b> You run at 80% speed while carrying. Stand at the altar for 2.5 s to set it. Every stone makes the Howler faster and angrier.</li>
+      <li><b>Escape.</b> The last stone opens the south gate slowly. You can squeeze under after about 16 s, and you have 80 s to get out.</li>
+    </ol>
+    <h4>How the Howler hunts</h4>
+    <ul>
+      <li>It's nearly blind to anything holding still, but it <b>hears</b> running, landing, slaps and banana splats. <b>Creeping is silent</b> (hold Shift, push the stick a little, or move your hands slowly in VR).</li>
+      <li>It breathes in, then <b>howls</b>. When it howls, <b>FREEZE</b>. Anything that moves within 48 m gives itself away. Each floor between you counts as 7 m more.</li>
+      <li>If it finds you standing still it sniffs your face. Don't move, not even your hands in VR. Survive it for +15 points.</li>
+      <li>Throw a banana to lure it somewhere else. A direct hit makes it angry, and it slips on peels too.</li>
+      <li>Only apes fit through the crawl holes. It claws in after you, and roots push you out after 7 s.</li>
+      <li>There are <b>28 hiding places</b>: shrines, jar circles and fern thickets. Hold still inside and it won't see you, unless it's within about 3 m or watched you go in.</li>
+      <li>Wading in the cistern or the pool is 1.4 times as loud.</li>
+      <li>It gives up a chase after 14 to 19 s if you stay ahead.</li>
+    </ul>
+    <h4>Caught?</h4>
+    <p>You wake up in a cage in its nest. A friend who stands at the cage for 1.2 s frees you. If nobody comes in time, or you get caught too often, you turn <b>Hollow</b> and hunt your friends.</p>
+    <table class="wtable small">
+      <thead><tr><th>Scare level</th><th>Howler speed</th><th>Time in the cage</th><th>Turn Hollow on catch</th></tr></thead>
+      <tbody>
+        <tr><td>Spooky (gentler)</td><td>slower</td><td>80 s</td><td>5th</td></tr>
+        <tr><td>Scary (default)</td><td>normal</td><td>66 s</td><td>4th</td></tr>
+        <tr><td>Nightmare</td><td>faster</td><td>46 s</td><td>3rd</td></tr>
+      </tbody>
+    </table>
+    <ul><li>A drifting spark shows the way: always while you carry a stone or run for the gate, and now and then while you search.</li><li>Torches dim when the real Howler is near. Not every spooky thing is real, but dimming torches always are.</li><li>Younger players should choose <b>Spooky</b>.</li></ul>
+  </section>
+
+  <section class="mode" id="m-roam">
+    <h3>Free Roam</h3>
+    <p class="rule">No IT and no clock. Explore any world (the Open World is best), swing the vines and hang out. Slap hands with another ape for a <b>high five</b>, and the first high five with someone makes you friends. Friends get a ★ on their name tag.</p>
+    <ul><li>Emotes work in every mode: 1 wave, 2 chest beat, 3 hoot.</li><li>Bots in Free Roam come over, wave back and high-five.</li></ul>
+  </section>
+</article>
+
+<!-- WORLDS -->
+<article class="wiki-sec" id="worlds">
+  <h2>🗺️ Worlds</h2>
+  <p>There are 10 worlds. Each one is also an area (a biome) of the big Open World.</p>
+  <div class="wiki-grid worlds-grid">
+    <div class="wcard"><h3>Canopy Grove</h3><p>The classic jungle: a giant tree, treehouse decks, rope bridges, towers and bounce mushrooms. <b>Tip:</b> the round decks have hatches you can climb up through.</p></div>
+    <div class="wcard"><h3>Bayou Swamp</h3><p>Tree islands joined by rope bridges and boardwalks over murky water, with gators. <b>Tip:</b> lily pads bounce you. Stay out of the water: it's slow and gators hunt there.</p></div>
+    <div class="wcard"><h3>Glacier Caves</h3><p>Snow drifts, a frozen lake you slide on, an ice cave you can climb on top of, and an ice bridge. <b>Tip:</b> the frozen lake is fast to cross but hard to turn on.</p></div>
+    <div class="wcard"><h3>Lava Isles</h3><p>Basalt islands in a lava sea, joined by causeways and stepping stones, with a volcano that has a bounce pad in its crater. <b>Tip:</b> the lava is always deadly here, so never jump short.</p></div>
+    <div class="wcard"><h3>Frostline Station</h3><p>An ice shelf with tunnels, stairs, a research station, ice floes and cable cars. <b>Tip:</b> the tunnels are great for losing a chaser.</p></div>
+    <div class="wcard"><h3>Cloud Kingdom</h3><p>Floating sky islands with a marble temple, rainbow bridges and bounce pads. <b>Tip:</b> use the bounce pads to jump islands. Bots plan their jumps here, so they're good at it too.</p></div>
+    <div class="wcard"><h3>Crystal Caves</h3><p>A canyon round a hollow crystal mountain, mine scaffolds up to a hole in the roof, and tunnels with mine carts. <b>Tip:</b> the scaffolds are the fastest way up.</p></div>
+    <div class="wcard"><h3>Sunken Temple</h3><p>A three-floor stone maze at night: 8 stairs, 7 climbing shafts, balconies, a flooded cistern and the Wrong Rooms. Home of Primal Fear. <b>Tip:</b> learn the shafts. They're the quickest way between floors.</p></div>
+    <div class="wcard"><h3>Shipwreck Cove</h3><p>A turquoise lagoon with a galleon broken in two. Run through the hold, climb the rigging to the crow's nest, and slide down the fallen mast. There's also a skull cave, a lighthouse, stilt huts and a sea arch. <b>Tip:</b> the room behind the skull's eyes is a great lookout.</p></div>
+    <div class="wcard"><h3>Open World</h3><p>One big island that joins every biome, with beaches, shallows and the Vine Ring of giant jungle trees. The sky, fog and weather change as you move between areas. <b>Tip:</b> wade too far out and the sea sweeps you back to shore.</p></div>
+  </div>
+</article>
+
+<!-- HAZARDS -->
+<article class="wiki-sec" id="hazards">
+  <h2>⚠️ Hazards</h2>
+  <div class="wiki-grid">
+    <div class="wcard"><h3>Killer plants</h3><p>They sway, lunge and bite with a reach of about 5 m, then burrow and pop up somewhere else (watch for the dirt trail). A bite sends you back to a start point and costs 10 points. In Floor is Lava it knocks you out.</p></div>
+    <div class="wcard"><h3>Gators</h3><p>They cruise the swamp and the cove's water with only their backs showing, swim fast at anyone in or near the water, and chase a short way onto land. An ape on dry land outruns them. A bite counts like a killer plant.</p></div>
+    <div class="wcard"><h3>Lava</h3><p>In Lava Isles and Floor is Lava, touching lava means you're out (or back to a start point in other modes).</p></div>
+    <div class="wcard"><h3>The sea</h3><p>In the Open World, deep water sweeps you back to the beach. It's safe, but it wastes time in a chase.</p></div>
+  </div>
+</article>
+
+<!-- COINS -->
+<article class="wiki-sec" id="coins">
+  <h2>🪙 Coins, levels and the store</h2>
+  <p>You start with <b>150 Primal Coins</b>. Every finished match pays coins and XP. Nothing in the game costs real money.</p>
+  <h3>How rewards are worked out</h3>
+  <ul>
+    <li>Every match pays a base amount, more for each <b>tag</b>, more for every second you <b>survived</b>, and a bonus for finishing <b>1st</b> (biggest), 2nd or 3rd.</li>
+    <li><b>Bot skill</b> multiplies it: Rookie ×1, Intermediate ×1.5, Veteran ×2.2.</li>
+    <li><b>Bigger lobbies</b> pay up to 50% more coins.</li>
+  </ul>
+  <div class="callout">💡 <b>Fastest coins:</b> a full lobby with Veteran bots, in a mode with lots of tags (Infection or Classic). Even if you don't win, tags and survival time add up.</div>
+  <h3>The store</h3>
+  <p>The store has <b>120 items</b>: <b>28 furs</b> (colours and patterns like tiger, zebra, panda, galaxy and rainbow), <b>37 hats</b>, <b>24 face items</b> (glasses, masks, beards and face paint), <b>15 back items</b> (capes, wings, packs and a jetpack) and <b>16 trails</b>. Since 0.5.18 every hat, face and back item has its own detailed model.</p>
+  <ul>
+    <li>Tap an item to try it on, and drag the ape to turn it round.</li>
+    <li>Some items are <b>free once you reach their level</b>. The results screen tells you when you unlock one.</li>
+    <li>Your outfit shows for everyone in online and LAN games.</li>
+    <li>What you wear on your head is hidden from your own view in first person and VR, so it never blocks your eyes. Everyone else still sees it.</li>
+  </ul>
+</article>
+
+<!-- ONLINE -->
+<article class="wiki-sec" id="online">
+  <h2>🌍 Online and LAN play</h2>
+  <h3>Online (anywhere)</h3>
+  <ul>
+    <li><b>⚡ Quick Play</b> puts you straight into the busiest open public game, or starts one others can join.</li>
+    <li><b>Create a lobby</b> to host. You get a <b>6-letter join code</b> with a Copy button. Add a <b>4-digit PIN</b> to lock it, and choose whether it shows in the public list.</li>
+    <li><b>Join</b> by typing a friend's code (and PIN), or tap a lobby in <b>Lobbies open now</b>. 🔒 means it needs a PIN.</li>
+    <li>The host picks the world, the mode, how many apes to fill to with bots, and the bots' skill.</li>
+    <li>Everyone must have the <b>same version</b>. If someone can't join, update everyone from this site.</li>
+  </ul>
+  <div class="callout">🔒 <b>Safe by design:</b> there are no accounts and no chat. Games go through the lobby server, so players never see each other's IP address. PINs are checked by the server and never shown.</div>
+  <h3>LAN (same Wi-Fi)</h3>
+  <ul>
+    <li>Press <b>📶 LAN</b>. One device hosts, and everyone else on the same Wi-Fi sees the game and taps to join. Up to 8 players.</li>
+    <li>Guest or hotel Wi-Fi often blocks devices from seeing each other. A home network or a phone hotspot works.</li>
+    <li>If a game doesn't show up, type the address shown on the host's screen.</li>
+    <li>On Windows, allow Primal Tag through the firewall on <b>Private networks</b> the first time you host.</li>
+  </ul>
+  <p>If a player leaves mid-match, a bot takes over their ape.</p>
+</article>
+
+<!-- VR -->
+<article class="wiki-sec" id="vr">
+  <h2>🥽 VR guide</h2>
+  <p>Since 0.5.16, VR uses the same hand movement as Gorilla Tag (a port of the open-source GorillaLocomotion). There's no stick walking: your arms are your legs.</p>
+  <ul>
+    <li><b>Move:</b> put your hands on the ground and push it behind you, like rowing on land.</li>
+    <li><b>Leap:</b> push fast and let go. You fly with the speed of your push.</li>
+    <li><b>Climb:</b> hold the grip on a wall or trunk and pull yourself up hand over hand.</li>
+    <li><b>Swing:</b> hold the grip near a vine.</li>
+    <li><b>Tag or slap:</b> touch an ape with a moving hand.</li>
+    <li><b>Throw:</b> hold the trigger, swing your arm and let go.</li>
+    <li><b>Turn:</b> right stick (snap turns). Press it to reset your height.</li>
+    <li><b>Emotes:</b> X wave, Y chest beat, A hoot, B wave.</li>
+    <li><b>Menus:</b> point at the floating panel and pull the trigger. In a match the panel sits on your left wrist.</li>
+  </ul>
+  <div class="callout">💡 <b>VR tips:</b> short, quick pushes are faster than big slow ones. Ice lets your hands slip. In Primal Eclipse, beat the drums with your real hands. In Primal Fear, keep your hands still while the Howler sniffs you.</div>
+  <h3>Three ways to play in VR</h3>
+  <ul>
+    <li><b>Quest app:</b> the fastest, and it needs Developer Mode. See <a href="index.html#install">Install</a>.</li>
+    <li><b>Quest browser:</b> no Developer Mode needed. Open <a href="play/">the browser version</a> in the headset and press ENTER VR.</li>
+    <li><b>PC VR:</b> in the Windows version, press <b>🥽 Play in VR headset</b> on the menu (SteamVR or Quest Link).</li>
+  </ul>
+  <p class="muted">Play in a clear space inside your boundary, and take breaks.</p>
+</article>
+
+<!-- WEBCAM -->
+<article class="wiki-sec" id="webcam">
+  <h2>📷 Webcam mode</h2>
+  <p>On Windows you can move your real arms in front of a webcam to move your ape's arms. It's off every time the game starts.</p>
+  <ol class="steps">
+    <li>Plug in a webcam and start the Windows version.</li>
+    <li>On the main menu, set <b>Controls</b> to <b>Webcam</b>. The camera window opens by itself.</li>
+    <li>Allow the camera, and stand back so your head, shoulders and both hands are in view.</li>
+    <li>Start a match. Press <b>Space</b> any time to re-centre.</li>
+    <li>If you close the camera window, the <b>📷</b> button (shown only while webcam mode is on) opens it again.</li>
+  </ol>
+  <ul>
+    <li>Slap your hands down toward the ground and push to hop forward.</li>
+    <li>Make a fist near a vine to swing. Swing a hand into an ape to tag it.</li>
+    <li>Fist, swing, then open your hand to throw.</li>
+    <li>Turn with the mouse or a small turn of your head.</li>
+    <li>The camera picture stays on your computer.</li>
+  </ul>
+</article>
+
+<!-- GRAPHICS -->
+<article class="wiki-sec" id="graphics">
+  <h2>⚙️ Graphics and speed</h2>
+  <p>Settings has five graphics levels: <b>Auto</b>, <b>Low</b>, <b>Medium</b>, <b>High</b> and <b>Ultra</b>. Every level builds exactly the same map, so a phone on Low and a PC on Ultra can play together fairly.</p>
+  <table class="wtable">
+    <thead><tr><th>Setting</th><th>Best for</th><th>What changes</th></tr></thead>
+    <tbody>
+      <tr><td>Auto</td><td>Everyone (default)</td><td>Low on most phones, Medium on fast phones, High on a PC. On a PC it lowers the 3D resolution only when the graphics card falls behind.</td></tr>
+      <tr><td>Low</td><td>Budget phones</td><td>More haze in the distance, simpler far ground, short shadows, no bloom or anti-aliasing.</td></tr>
+      <tr><td>Medium</td><td>Good phones, tablets</td><td>Softer shadows and more detail.</td></tr>
+      <tr><td>High</td><td>Most PCs</td><td>Light shafts through the trees, distance blur, bounce light.</td></tr>
+      <tr><td>Ultra</td><td>Fast PCs</td><td>Everything on, including full global illumination.</td></tr>
+    </tbody>
+  </table>
+  <ul>
+    <li>Laggy phone? Choose <b>Auto</b> or <b>Low</b>, close other apps, and keep the phone cool.</li>
+    <li>On a PC, <b>F11</b> (or Alt+Enter) switches full screen.</li>
+    <li>Headsets always use lighter settings to hold a smooth frame rate.</li>
+  </ul>
+</article>
+
+<!-- CONTROLS -->
+<article class="wiki-sec" id="controls">
+  <h2>🎮 All controls</h2>
+  <div class="table-wrap">
+    <table class="wtable">
+      <thead><tr><th>Action</th><th>Keyboard + mouse</th><th>Gamepad</th><th>Phone</th><th>VR</th></tr></thead>
+      <tbody>
+        <tr><td>Move</td><td>W A S D</td><td>Left stick</td><td>Drag left side</td><td>Push with your hands</td></tr>
+        <tr><td>Look</td><td>Mouse</td><td>Right stick</td><td>Drag right side</td><td>Your head · right stick turns</td></tr>
+        <tr><td>Jump</td><td>Space</td><td>A</td><td>JUMP</td><td>Push fast and let go</td></tr>
+        <tr><td>Climb</td><td>Hold W into a wall</td><td>Push into a wall</td><td>Push into a wall</td><td>Hold grip and pull</td></tr>
+        <tr><td>Slap left / right</td><td>Left / right click (or Q / E)</td><td>X / B or bumpers</td><td>SLAP L / SLAP R</td><td>Swing a hand</td></tr>
+        <tr><td>Throw</td><td>R or middle click</td><td>Right trigger</td><td>THROW</td><td>Hold trigger, swing, release</td></tr>
+        <tr><td>Creep (Primal Fear)</td><td>Hold Shift</td><td>Push the stick a little</td><td>Drag a little</td><td>Move your hands slowly</td></tr>
+        <tr><td>First / third person</td><td>V</td><td>Y</td><td>CAM</td><td>Always first person</td></tr>
+        <tr><td>Look around your ape</td><td>Hold Alt or C</td><td>Press right stick</td><td>–</td><td>–</td></tr>
+        <tr><td>Emotes</td><td>1 wave · 2 chest beat · 3 hoot</td><td>D-pad up · left · right</td><td>WAVE</td><td>X · Y · A · B</td></tr>
+        <tr><td>Scores</td><td>Hold Tab</td><td>Back</td><td>–</td><td>Wrist panel</td></tr>
+        <tr><td>Full screen</td><td>F11 or Alt+Enter</td><td>–</td><td>–</td><td>–</td></tr>
+        <tr><td>Pause</td><td>Esc or P</td><td>Start</td><td>II</td><td>Left menu button</td></tr>
+      </tbody>
+    </table>
+  </div>
+</article>
+
+<!-- TROUBLESHOOTING -->
+<article class="wiki-sec" id="trouble">
+  <h2>🛠️ Fixing problems</h2>
+  <div class="faq">
+    <details><summary>"App not installed" on Android</summary><p>Delete the old download, download the APK again and let it finish completely. Install it over the old game. Never uninstall first, or you lose your coins.</p></details>
+    <details><summary>Windows says "Windows protected your PC"</summary><p>Click <b>More info → Run anyway</b>. This happens with games that aren't from the Microsoft Store. Keep <code>PrimalTag.exe</code> and <code>PrimalTag.pck</code> in the same folder.</p></details>
+    <details><summary>My friend can't join my lobby</summary><p>Make sure you both have the newest version. Unlisted lobbies don't appear in the list, so send the code. Locked lobbies need the PIN.</p></details>
+    <details><summary>I can't see a LAN game</summary><p>Both devices must be on the same Wi-Fi. Guest Wi-Fi often blocks this. Try typing the host's address, or use online play instead.</p></details>
+    <details><summary>The game is laggy on my phone</summary><p>Set Graphics to Auto or Low and close other apps. Versions 0.5.3 and later run much better on budget phones.</p></details>
+    <details><summary>Online play says my copy isn't official</summary><p>Only the files from this website can play online. Download the game again from the <a href="index.html#download">download section</a> and install it over your copy.</p></details>
+    <details><summary>The webcam doesn't track me</summary><p>Check the camera window is open (press 📷 on the menu while webcam mode is on), allow camera access, and stand back so your hands are in view. Good, even light helps.</p></details>
+    <details><summary>The Quest browser version is black or won't start</summary><p>Wait for it to load fully the first time (it's big), then press ENTER VR. If it stays black, close the tab and open it again.</p></details>
+  </div>
+</article>
+
+<!-- TOP TIPS -->
+<article class="wiki-sec" id="tips">
+  <h2>🏆 Top 20 tips</h2>
+  <ol class="tiplist">
+    <li>Chain-jump everywhere. Hitting jump right as you land is the biggest speed boost in the game.</li>
+    <li>Never run in a straight line from IT. Everyone runs the same speed, so turns, climbs and jumps are how you escape.</li>
+    <li>Always know your second exit before you climb onto something.</li>
+    <li>Vines are faster than the ground when you chain them. Practise on the Vine Ring in Free Roam.</li>
+    <li>Throw bananas where an ape is going, not where it is.</li>
+    <li>Drop peels on bridges and ladder tops while you're being chased.</li>
+    <li>A stick beats a slap. Pick one up before you raid in Capture the Banana Tree.</li>
+    <li>In Freeze Tag, thaw a friend from the far side, then split up.</li>
+    <li>In Infection, keep moving between areas. Corners become traps.</li>
+    <li>In Crown Keeper, the keeper should climb, and hunters should throw.</li>
+    <li>In Floor is Lava, head up the moment you hear the warning, but don't fight for the very top too early.</li>
+    <li>In Primal Eclipse, drum with a friend: together you fill the sky 1.6 times faster.</li>
+    <li>In Primal Eclipse, stay near a drum when the sky is almost full. The flip knocks nearby hunters down.</li>
+    <li>In Primal Fear, creep everywhere unless you're being chased. The Howler hears running.</li>
+    <li>In Primal Fear, freeze the moment it howls, and keep still while it sniffs you.</li>
+    <li>In Primal Fear, throw a banana away from you to lure the Howler off your trail.</li>
+    <li>In Primal Fear, rescue caged friends fast. Too long in the cage and they turn Hollow.</li>
+    <li>Stay out of the water in the swamp and the cove. You're slow there and gators hunt.</li>
+    <li>For the most coins, play full lobbies against Veteran bots.</li>
+    <li>Use third person (V) when climbing and swinging, and first person for aiming throws.</li>
+  </ol>
+</article>
+
+<p class="muted small wiki-foot">This wiki covers the game from version 0.5.20. Numbers can change in later updates. See <a href="index.html#updates">Updates and fixes</a> for what changed.</p>
+</main>
+</div>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="muted small"><a href="index.html">← Back to the Primal Tag home page</a> · © 2026 Primal Tag</p>
+  </div>
+</footer>
+
+<script src="assets/wiki.js" defer></script>
+</body>
+</html>
