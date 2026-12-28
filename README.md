@@ -34,7 +34,12 @@ Primal Tag is a 3D tag game where every player is an ape. You move like one: knu
 **Browser version for Quest**
 - 🌐 No Developer Mode needed: open [iviyst.github.io/primaltag-download/play](https://iviyst.github.io/primaltag-download/play/) in the headset's browser and press **ENTER VR**.
 
-**0.5.21 · VR 0.1.21 (latest)**
+**0.5.22 · VR 0.1.22 (latest)**
+- 🦍 **Ape faces stay in shape.** The muzzle and chin used to stretch when an ape turned its head, looked up or looked down.
+- 👄 **Apes have a real mouth** that opens when they hoot, slap or catch their breath.
+- 🥷 The bandana and ninja masks close neatly under the chin, and the beard moves with the jaw.
+
+**0.5.21 · VR 0.1.21**
 - 📷 **Webcam mode is off every time the game starts.** Before, picking it once made the game open the camera on every start. Pick it in the menu when you want it.
 
 **0.5.20 · VR 0.1.20**
@@ -123,10 +128,10 @@ See the full list on the website's Updates section.
 
 | Device | File | Version |
 |---|---|---|
-| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.21 |
-| 💻 Windows 10/11 (64-bit), includes PC VR and webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.21 |
-| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.21 |
-| 🌐 Meta Quest browser, no Developer Mode | [Play now](https://iviyst.github.io/primaltag-download/play/) | 0.5.21 |
+| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.22 |
+| 💻 Windows 10/11 (64-bit), includes PC VR and webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.22 |
+| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.22 |
+| 🌐 Meta Quest browser, no Developer Mode | [Play now](https://iviyst.github.io/primaltag-download/play/) | 0.5.22 |
 
 Everyone in an online or LAN game needs the same version. Only download from this page: Primal Protection only lets these official files play online.
 

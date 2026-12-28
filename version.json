@@ -1,39 +1,43 @@
 {
   "_about": "Read by the game to offer updates and to check that a copy is an official download. Add each new release's hashes; keep the old ones.",
   "android": {
-    "version": "0.5.21",
-    "build": 36,
+    "version": "0.5.22",
+    "build": 37,
     "url": "https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk",
     "hotfix": false,
     "notes": [
-      "📷 Webcam mode is off every time the game starts. Pick it in the menu when you want it"
+      "🦍 Ape faces no longer stretch when the head turns, looks up or looks down",
+      "👄 Apes have a real mouth that opens when they hoot, slap or catch their breath"
     ]
   },
   "windows": {
-    "version": "0.5.21",
-    "build": 36,
+    "version": "0.5.22",
+    "build": 37,
     "url": "https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip",
     "hotfix": false,
     "notes": [
-      "📷 Webcam mode is off every time the game starts. Pick it in the menu when you want it"
+      "🦍 Ape faces no longer stretch when the head turns, looks up or looks down",
+      "👄 Apes have a real mouth that opens when they hoot, slap or catch their breath"
     ]
   },
   "quest": {
-    "version": "0.1.21",
-    "build": 22,
+    "version": "0.1.22",
+    "build": 23,
     "url": "https://github.com/iviyst/primaltag-download#-meta-quest",
     "hotfix": false,
     "notes": [
-      "🤝 Matches the phone and Windows update 0.5.21"
+      "🦍 Ape faces no longer stretch when the head turns, looks up or looks down",
+      "👄 Apes have a real mouth that opens when they hoot, slap or catch their breath"
     ]
   },
   "web": {
-    "version": "0.5.21",
-    "build": 7,
+    "version": "0.5.22",
+    "build": 8,
     "url": "https://iviyst.github.io/primaltag-download/play/",
     "hotfix": false,
     "notes": [
-      "🤝 Matches the phone and Windows update 0.5.21"
+      "🦍 Ape faces no longer stretch when the head turns, looks up or looks down",
+      "👄 Apes have a real mouth that opens when they hoot, slap or catch their breath"
     ]
   },
   "official": {
@@ -52,7 +56,8 @@
       "5e6df9fdfd63d30d20f9674fec4b885f138b85d943a405cb06fd37eb874e4927",
       "ab84ec4e0d44ac13a10ce8f36d8dcb09532f30f8350ef47e7a889cb499f42d66",
       "8f0c9762340704de19cb2e2b82492d84b3c1316f45e36bd40d2948649212c357",
-      "c5803af185c64a8d49e5c736b812a8b9f1c88767f1cc10049dc3bceda5ba4931"
+      "c5803af185c64a8d49e5c736b812a8b9f1c88767f1cc10049dc3bceda5ba4931",
+      "fece1e4cd1e86f72ef2c2833f2041264bb4b637d7738278929c2ea2a3751c972"
     ],
     "quest": [
       "56403bc932927453292ab9a3e31999fed375e72ad71503a5f0de72da0f6cb4f9",
@@ -67,7 +72,8 @@
       "7454c4800b904863f73c8ac6e540f80abd8d98ce2de7c4c4af236f883daf073c",
       "9280298c9949248c5f422aa76f47d7b49547db2768b69ac519d8baf3cfc39655",
       "dfac853368b257a23d8f1596511492a92f96300337f4e549cd5724a7f5e7742a",
-      "57199308ae5f02aa0a7330e06aa1745b01cd8d592c3015a4bbdc5afed6fe9fca"
+      "57199308ae5f02aa0a7330e06aa1745b01cd8d592c3015a4bbdc5afed6fe9fca",
+      "3547e17140a7234b2f55ef0e7f4a9a97809742758a8689cdf27a253befe8638b"
     ],
     "windows_pck": [
       "86c81a02a3fb843194e3061e8a361ad2b6a1d60b6960333bf99338973463e751",
@@ -84,7 +90,8 @@
       "0d5f4cf7ab49f0198cac0bd4bbe70df6f112e3e7ee814f75d0ccc9bc8387d84e",
       "ee807bed4cb957463edb8516f8f900ae862e2f2876b48f2eebd944f3e78fdd51",
       "34456655fdc819ea8f675bf44f277151e7896afb8c198e3b43ced92a6cb6ba23",
-      "25fcb24de218b518cacc56b867c929483ed536be75b76d2c1a20dbf4683df6e3"
+      "25fcb24de218b518cacc56b867c929483ed536be75b76d2c1a20dbf4683df6e3",
+      "11d72b718293857cca6798fde911069ffb617115a76db9cee8a22da07caec0c2"
     ],
     "windows_exe": [
       "034cf5d6053ec1245ecc06e86b24f9ec05a6a298ce53a4f3c7621ef63abc0908",
@@ -101,7 +108,8 @@
       "6394bde1be5ad2dab8d9b1ebf05551574529941b5d8c27b29a5a18f88c5db93b",
       "a11741eadf9620f9867a7142457300e2e5a91d8283241fad9cec42493b1b0943",
       "9612a9e51ce6a303ebbdc5d36d6453d635073b6a9b256c8b8c0093dba6fc1f0d",
-      "46ff0f0bb79b3a35cf9c50de78b365842ee62d7abc0a3c180c23db9858045d21"
+      "46ff0f0bb79b3a35cf9c50de78b365842ee62d7abc0a3c180c23db9858045d21",
+      "b699b13431fd5d752ddea6c044bff7c2ccab304f1449585119132248965555a4"
     ],
     "web_pck": [
       "14cbb4c171af30a0b20b2466620f60c3e89a88fbd93d8e2156fde3953889038d",
@@ -110,7 +118,8 @@
       "24017a434f388515c85655684b74edcce6d4a0996b4c63471fc9e80d8ddf0161",
       "4829bb3c5001cb5402a2c99080c822b41d7f9c0bc449e75c0df67259d432a91f",
       "98a1f25005f98e95ef52d18ccc65380c8ea960c5a06e109c496029649f59938e",
-      "e0468e699adac27e7fb84c32a167689a9c343c5b7c34a768fa68933891cd3909"
+      "e0468e699adac27e7fb84c32a167689a9c343c5b7c34a768fa68933891cd3909",
+      "4cd2d17e5ea7ef14551d9c9af7a719de948a77f7a498a0c071b7486c3c188bc7"
     ]
   }
 }
