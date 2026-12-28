@@ -217,6 +217,8 @@ The [Primal Tag Wiki](https://iviyst.github.io/primaltag-download/wiki.html) exp
 A Roblox version of Primal Tag is being built, with the same apes, jungle and tag modes, an all-new lobby and the store, for VR, mouse and keyboard, console and mobile. Primal Fear is planned as its own Roblox game. It isn't public yet and there's no release date. The link will go on the website when it's ready.
 
 
+**Even more to do on Roblox.** On top of everything above, the Roblox version already has a five-level obby with boss fights, a three-floor jungle mall (the Banana Bazaar) with trading tables, player stores, item search and a live auction house, plus treasure chests, daily goals and a season road map. Ranked matches, clans, tournaments, collecting modes and a bigger lobby with swimming, boats and underwater challenges are on the way.
+
 **Want to help run it?** Players aged 16 and over can apply to join the staff team (moderator, secondary admin or full admin) on the [staff application page](https://iviyst.github.io/primaltag-download/apply.html).
 ## How to play online
 
