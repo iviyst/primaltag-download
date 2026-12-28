@@ -23,7 +23,7 @@
 Primal Tag is a 3D tag game where every player is an ape. You move like one: knuckle-running, climbing walls hand over hand, grabbing ledges, swinging from vines and slapping whoever is in reach. Play bots right away, join friends online with a code, or play on the same Wi-Fi. Phones, PCs and Quest headsets all play in the same match.
 
 - **11 modes:** Primal Fear (new), Primal Eclipse, Capture the Banana Tree (4 v 4), Classic Tag, Infection, Freeze Tag, Banana Grab, Banana Bomb, Crown Keeper, Floor is Lava and Free Roam
-- **10 worlds:** Sunken Temple (Primal Fear), Canopy Grove, Bayou Swamp, Glacier Caves, Lava Isles, Frostline Station, Cloud Kingdom, Crystal Caves, Shipwreck Cove (new) and one big Open World
+- **10 worlds:** Sunken Temple (Primal Fear, three floors), Canopy Grove, Bayou Swamp, Glacier Caves, Lava Isles, Frostline Station, Cloud Kingdom, Crystal Caves, Shipwreck Cove (new) and one big Open World
 - **Online lobbies:** share a 6-letter join code, lock it with a 4-digit PIN, or pick a lobby from the list
 - **Primal Protection anti-cheat:** built in, so online and LAN games stay fair
 - **Store:** earn Primal Coins by playing and spend them on furs, hats, face gear and trails. No real-money purchases, no ads, no accounts.
@@ -33,7 +33,13 @@ Primal Tag is a 3D tag game where every player is an ape. You move like one: knu
 **Browser version for Quest**
 - 🌐 No Developer Mode needed: open [iviyst.github.io/primaltag-download/play](https://iviyst.github.io/primaltag-download/play/) in the headset's browser and press **ENTER VR**.
 
-**0.5.19 · VR 0.1.19 (latest)**
+**0.5.20 · VR 0.1.20 (latest)**
+- 👻 **Primal Fear's Sunken Temple is now massive:** three floors, stairs, climbing shafts, a flooded cistern, an open courtyard and plenty of places to hide.
+- 🐾 The Howler hunts on every floor and climbs after you.
+- 🏝️ The big temple stands in the Open World too.
+- Everyone in a match needs 0.5.20.
+
+**0.5.19 · VR 0.1.19**
 - 🥽 **Your own headband, hat and face gear no longer cover your view** in VR and first person. Everyone else still sees them.
 - 🏴‍☠️ **New map, Shipwreck Cove:** a galleon broken in two, a lighthouse, huts and a lagoon. It's also part of the Open World.
 - 🔊 Primal Fear has a scarier Howler, apes that sound like real apes, and its own menu music.
@@ -113,10 +119,10 @@ See the full list on the website's Updates section.
 
 | Device | File | Version |
 |---|---|---|
-| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.19 |
-| 💻 Windows 10/11 (64-bit), includes PC VR and webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.19 |
-| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.19 |
-| 🌐 Meta Quest browser, no Developer Mode | [Play now](https://iviyst.github.io/primaltag-download/play/) | 0.5.19 |
+| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.20 |
+| 💻 Windows 10/11 (64-bit), includes PC VR and webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.20 |
+| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.20 |
+| 🌐 Meta Quest browser, no Developer Mode | [Play now](https://iviyst.github.io/primaltag-download/play/) | 0.5.20 |
 
 Everyone in an online or LAN game needs the same version. Only download from this page: Primal Protection only lets these official files play online.
 
