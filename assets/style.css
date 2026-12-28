@@ -339,7 +339,7 @@ details p{color:var(--mute);margin:8px 0 0}
 /* New look + Roblox sections (index.html) */
 .newlook-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .newlook-grid .card .body p{font-size:.95rem}
-.newlook-hero{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin-bottom:18px}
+.newlook-hero{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin-bottom:18px;align-items:start}
 .newlook-hero figure{margin:0}
 .roblox{position:relative;overflow:hidden;border-radius:28px;border:1px solid rgba(255,255,255,.12);
   background:radial-gradient(700px 360px at 85% 20%,rgba(255,60,60,.18),transparent 70%),linear-gradient(135deg,#141a22,#0c1410 60%);padding:40px}

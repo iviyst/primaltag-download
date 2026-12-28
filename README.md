@@ -7,6 +7,7 @@
   <b><i>Why swing through blocky 1995 graphics when you can swing through 2026?</i></b><br>
   <b>Be the ape.</b> Knuckle-run, climb anything, swing through the trees and tag everyone, with friends anywhere in the world.<br>
   <a href="https://iviyst.github.io/primaltag-download/"><b>🌐 Website</b></a> ·
+  <a href="https://iviyst.github.io/primaltag-download/wiki.html"><b>📖 Wiki</b></a> ·
   <a href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk"><b>📱 Android</b></a> ·
   <a href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip"><b>💻 Windows</b></a> ·
   <a href="https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk"><b>🥽 Meta Quest</b></a> ·
@@ -14,8 +15,8 @@
 </p>
 
 <p align="center">
-  <img src="assets/img/furs.jpg" width="49%" alt="Six apes in different furs and hats in Canopy Grove">
-  <img src="assets/img/outfits.jpg" width="49%" alt="A chase across the open world">
+  <img src="assets/img/lineup.jpg" width="49%" alt="Six apes in the new furs and hats in Canopy Grove">
+  <img src="assets/img/cove-chase.jpg" width="49%" alt="A chase through Shipwreck Cove">
 </p>
 
 ## What is it?
@@ -195,11 +196,20 @@ Graphics are simpler, and there's no same-Wi-Fi (LAN) play. Coins are saved in t
 ### 📷 Webcam mode (Windows)
 
 1. Plug in a webcam and start the Windows version.
-2. In the main menu set **Controls** to **Webcam**, then click **📷**. A tracker page opens in your browser.
+2. In the main menu set **Controls** to **Webcam**. The camera window opens by itself.
 3. Allow the camera and stand back so your head, shoulders and hands are in view.
-4. Keep the game and the browser page both on screen, then start a match. **Space** re-centres.
+4. Start a match. **Space** re-centres. If you close the camera window, the **📷** button (shown only while webcam mode is on) opens it again.
+5. Webcam mode is off every time the game starts, so pick it again when you want it.
 
 Slap your hands down and push to hop, make a fist near a vine to swing, swing a hand into apes to tag, and fist-swing-open to throw. The camera picture stays on your computer.
+
+## 📖 Wiki: tips and tricks
+
+The [Primal Tag Wiki](https://iviyst.github.io/primaltag-download/wiki.html) explains every mode, world and move with the real numbers from the game: chain-jump timing, how the Howler hears you, how the war drums work, how coins are worked out, VR and webcam tips, fixes for common problems, and 20 top tips.
+
+## 🟥 Coming soon: Primal Tag on Roblox
+
+A Roblox version of Primal Tag is being built, with the same apes, jungle and tag modes, an all-new lobby and the store, for VR, mouse and keyboard, console and mobile. Primal Fear is planned as its own Roblox game. It isn't public yet and there's no release date. The link will go on the website when it's ready.
 
 ## How to play online
 
