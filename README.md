@@ -33,7 +33,10 @@ Primal Tag is a 3D tag game where every player is an ape. You move like one: knu
 **Browser version for Quest**
 - 🌐 No Developer Mode needed: open [iviyst.github.io/primaltag-download/play](https://iviyst.github.io/primaltag-download/play/) in the headset's browser and press **ENTER VR**.
 
-**0.5.20 · VR 0.1.20 (latest)**
+**0.5.21 · VR 0.1.21 (latest)**
+- 📷 **Webcam mode is off every time the game starts.** Before, picking it once made the game open the camera on every start. Pick it in the menu when you want it.
+
+**0.5.20 · VR 0.1.20**
 - 👻 **Primal Fear's Sunken Temple is now massive:** three floors, stairs, climbing shafts, a flooded cistern, an open courtyard and plenty of places to hide.
 - 🐾 The Howler hunts on every floor and climbs after you.
 - 🏝️ The big temple stands in the Open World too.
@@ -119,10 +122,10 @@ See the full list on the website's Updates section.
 
 | Device | File | Version |
 |---|---|---|
-| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.20 |
-| 💻 Windows 10/11 (64-bit), includes PC VR and webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.20 |
-| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.20 |
-| 🌐 Meta Quest browser, no Developer Mode | [Play now](https://iviyst.github.io/primaltag-download/play/) | 0.5.20 |
+| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.21 |
+| 💻 Windows 10/11 (64-bit), includes PC VR and webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.21 |
+| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.21 |
+| 🌐 Meta Quest browser, no Developer Mode | [Play now](https://iviyst.github.io/primaltag-download/play/) | 0.5.21 |
 
 Everyone in an online or LAN game needs the same version. Only download from this page: Primal Protection only lets these official files play online.
 
