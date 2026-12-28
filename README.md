@@ -216,6 +216,8 @@ The [Primal Tag Wiki](https://iviyst.github.io/primaltag-download/wiki.html) exp
 
 A Roblox version of Primal Tag is being built, with the same apes, jungle and tag modes, an all-new lobby and the store, for VR, mouse and keyboard, console and mobile. Primal Fear is planned as its own Roblox game. It isn't public yet and there's no release date. The link will go on the website when it's ready.
 
+
+**Want to help run it?** Players aged 16 and over can apply to join the staff team (moderator, secondary admin or full admin) on the [staff application page](https://iviyst.github.io/primaltag-download/apply.html).
 ## How to play online
 
 1. Tap **🌍 ONLINE** on the main menu.

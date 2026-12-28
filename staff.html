@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Primal Tag staff applications (owner only)</title>
+<link rel="icon" href="assets/img/icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="wiki-page apply-page">
+<header class="nav solid"><a class="brand" href="index.html"><img src="assets/img/icon.png" alt="" width="34" height="34"><span>Primal Tag</span></a></header>
+<main class="wrap apply-main" style="padding-top:100px">
+  <p class="kicker">Owner only</p>
+  <h1>Staff applications</h1>
+  <p class="muted">Type the reading key you saved in Cloudflare as <code>APPLY_KEY</code>. The key stays in this browser tab only and is forgotten when you close it. Nothing on this page works without it.</p>
+  <form class="staff-bar" id="keyForm">
+    <input type="password" id="key" placeholder="Reading key" autocomplete="current-password" style="min-width:260px">
+    <button class="btn small" type="submit">Open</button>
+    <select id="filter"><option value="">All</option><option value="new">New</option><option value="reviewing">Reviewing</option><option value="accepted">Accepted</option><option value="declined">Declined</option></select>
+    <select id="roleFilter"><option value="">Every role</option><option value="moderator">Moderator</option><option value="subadmin">Secondary admin</option><option value="admin">Full admin</option></select>
+    <span class="muted small" id="count"></span>
+  </form>
+  <div id="list"></div>
+</main>
+<script src="assets/staff.js" defer></script>
+</body>
+</html>
