@@ -34,7 +34,12 @@ Primal Tag is a 3D tag game where every player is an ape. You move like one: knu
 **Browser version for Quest**
 - 🌐 No Developer Mode needed: open [iviyst.github.io/primaltag-download/play](https://iviyst.github.io/primaltag-download/play/) in the headset's browser and press **ENTER VR**.
 
-**0.5.24 · VR 0.1.24 (latest)**
+**0.5.25 · VR 0.1.25 (latest)**
+- 🏝 **Solid walls.** Apes no longer sink into the shipwreck, or into roots, rocks, crystals and pipes on the other maps. The trees, frozen lake and icicles hold you too.
+- 🐾 **No more tight spots** that hold you under a root, and bots find their way round them.
+- 💀 **The Howler's glowing throat** no longer covers its jaw when it howls, and it stays flat when it lunges at you.
+
+**0.5.24 · VR 0.1.24**
 - 💀 **A new, far scarier Howler** in Primal Fear, with a cracked bone face, long bare fangs and ragged wet hair. When it sniffs at you, it looks you right in the eyes.
 - 🔥 **Sharper temple walls.** The stone and its carvings show properly in the torchlight.
 - 🌐 **Smaller browser download:** 136 MB the first time, down from 147 MB.
@@ -139,10 +144,10 @@ See the full list on the website's Updates section.
 
 | Device | File | Version |
 |---|---|---|
-| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.24 |
-| 💻 Windows 10/11 (64-bit), includes PC VR and webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.24 |
-| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.24 |
-| 🌐 Meta Quest browser, no Developer Mode | [Play now](https://iviyst.github.io/primaltag-download/play/) | 0.5.24 |
+| 📱 Android phone or tablet (64-bit) | [PrimalTag.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk) | 0.5.25 |
+| 💻 Windows 10/11 (64-bit), includes PC VR and webcam mode | [PrimalTag-Windows.zip](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip) | 0.5.25 |
+| 🥽 Meta Quest 2, 3, 3S, Pro | [PrimalTag-Quest.apk](https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Quest.apk) | VR 0.1.25 |
+| 🌐 Meta Quest browser, no Developer Mode | [Play now](https://iviyst.github.io/primaltag-download/play/) | 0.5.25 |
 
 Everyone in an online or LAN game needs the same version. Only download from this page: Primal Protection only lets these official files play online.
 
