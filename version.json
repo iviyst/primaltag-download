@@ -1,43 +1,61 @@
 {
   "_about": "Read by the game to offer updates and to check that a copy is an official download. Add each new release's hashes; keep the old ones.",
   "android": {
-    "version": "0.5.25",
-    "build": 40,
+    "version": "0.5.26",
+    "build": 41,
     "url": "https://github.com/iviyst/primaltag-download/raw/main/PrimalTag.apk",
     "hotfix": false,
     "notes": [
-      "🏝 Solid walls: apes no longer sink into the ship, roots, rocks and crystals",
-      "💀 The Howler's glowing throat no longer covers its jaw when it howls"
-    ]
+      "🌴 The game opens in the Great Banyan: walk around, swim, find treasure, and pick games, LAN and online play right there",
+      "🐵 New boy and girl apes, and hats that fit them",
+      "⬇ After this one the game updates itself, no web page needed"
+    ],
+    "file": {
+      "url": "https://raw.githubusercontent.com/iviyst/primaltag-download/fe861c84b38761959cdb39bfefb6226dfbcdc6fa/PrimalTag.apk",
+      "size": 86737211,
+      "sha256": "4654aa1227d715909315e17116dc24fa440cbbf38f49c2a0c063026215aeef56"
+    }
   },
   "windows": {
-    "version": "0.5.25",
-    "build": 40,
+    "version": "0.5.26",
+    "build": 41,
     "url": "https://github.com/iviyst/primaltag-download/raw/main/PrimalTag-Windows.zip",
     "hotfix": false,
     "notes": [
-      "🏝 Solid walls: apes no longer sink into the ship, roots, rocks and crystals",
-      "💀 The Howler's glowing throat no longer covers its jaw when it howls"
-    ]
+      "🌴 The game opens in the Great Banyan: walk around, swim, find treasure, and pick games, LAN and online play right there",
+      "🐵 New boy and girl apes, and hats that fit them",
+      "⬇ After this one the game updates itself, no web page needed"
+    ],
+    "file": {
+      "url": "https://raw.githubusercontent.com/iviyst/primaltag-download/fe861c84b38761959cdb39bfefb6226dfbcdc6fa/PrimalTag-Windows.zip",
+      "size": 94646578,
+      "sha256": "2d21c5411af48dca2033b5f648d39af0a0ae9aed0bcbdcc088a491a91411b687"
+    }
   },
   "quest": {
-    "version": "0.1.25",
-    "build": 26,
+    "version": "0.1.26",
+    "build": 27,
     "url": "https://github.com/iviyst/primaltag-download#-meta-quest",
     "hotfix": false,
     "notes": [
-      "🏝 Solid walls: apes no longer sink into the ship, roots, rocks and crystals",
-      "💀 The Howler's glowing throat no longer covers its jaw when it howls"
-    ]
+      "🌴 The game opens in the Great Banyan: walk around, swim, find treasure, and pick games, LAN and online play right there",
+      "🐵 New boy and girl apes, and hats that fit them",
+      "⬇ After this one the game updates itself, no web page needed"
+    ],
+    "file": {
+      "url": "https://raw.githubusercontent.com/iviyst/primaltag-download/fe861c84b38761959cdb39bfefb6226dfbcdc6fa/PrimalTag-Quest.apk",
+      "size": 82446778,
+      "sha256": "2ae451c18cc6a49ed54f44589019218b32682daadd7529d24f4a656979ab8d00"
+    }
   },
   "web": {
-    "version": "0.5.25",
-    "build": 11,
+    "version": "0.5.26",
+    "build": 12,
     "url": "https://iviyst.github.io/primaltag-download/play/",
     "hotfix": false,
     "notes": [
-      "🏝 Solid walls: apes no longer sink into the ship, roots, rocks and crystals",
-      "💀 The Howler's glowing throat no longer covers its jaw when it howls"
+      "🌴 The game opens in the Great Banyan: walk around, swim, find treasure, and pick games and online play right there",
+      "🐵 New boy and girl apes, and hats that fit them"
     ]
   },
   "official": {
@@ -60,7 +78,8 @@
       "fece1e4cd1e86f72ef2c2833f2041264bb4b637d7738278929c2ea2a3751c972",
       "4b3cd7dde40604796cf4d005837b88955347bc46a5b3c2358d118d17d3afe8fa",
       "dc5614de0004cc1b1c74dc4a795ba96d0de95f24d4c21e54a5a63243fcb13e9c",
-      "d0fc8aa352c0e406ea468d54b6eba66b596df5aba8fd40cb305e7e6c9bc38aa5"
+      "d0fc8aa352c0e406ea468d54b6eba66b596df5aba8fd40cb305e7e6c9bc38aa5",
+      "4654aa1227d715909315e17116dc24fa440cbbf38f49c2a0c063026215aeef56"
     ],
     "quest": [
       "56403bc932927453292ab9a3e31999fed375e72ad71503a5f0de72da0f6cb4f9",
@@ -79,7 +98,8 @@
       "3547e17140a7234b2f55ef0e7f4a9a97809742758a8689cdf27a253befe8638b",
       "c89809d1bcbe1cf6dab647a6b0fc6218834ee1aeed378fab79bc5afd1a69eea5",
       "e6ade210ac64b48768d182686c5ad9f402a732d41d92fec6bf962ebf3199e2a4",
-      "4f07b073e905ac21278a83093d68175e0f00d8be9a67a5cec4b7f35555955f5a"
+      "4f07b073e905ac21278a83093d68175e0f00d8be9a67a5cec4b7f35555955f5a",
+      "2ae451c18cc6a49ed54f44589019218b32682daadd7529d24f4a656979ab8d00"
     ],
     "windows_pck": [
       "86c81a02a3fb843194e3061e8a361ad2b6a1d60b6960333bf99338973463e751",
@@ -100,7 +120,8 @@
       "11d72b718293857cca6798fde911069ffb617115a76db9cee8a22da07caec0c2",
       "3ad8fed5cee8e368687aa7912c395726c825c0a9a44384be69b21a427744023a",
       "8d5723114dc6b2063ae1d3ae3b225c57a72b569735fe3a334c97c3c59b8da565",
-      "532266598554ba424eddf66c715cc4d98c94ce5beaf93cac39c468b4a803ee6f"
+      "532266598554ba424eddf66c715cc4d98c94ce5beaf93cac39c468b4a803ee6f",
+      "c67f56288134821842712b2c117ac276e6231966ca31ef44067c12fff11a0ca0"
     ],
     "windows_exe": [
       "034cf5d6053ec1245ecc06e86b24f9ec05a6a298ce53a4f3c7621ef63abc0908",
@@ -121,7 +142,8 @@
       "b699b13431fd5d752ddea6c044bff7c2ccab304f1449585119132248965555a4",
       "7947a001d37aab257fed16ead5c64adba414684aeb3cd98ea7d7f796546f8efa",
       "81145da27f65a1a95cf61728bfd75eed6d0337f5da5e6eb20ea3b1a7016a09a1",
-      "ad81d9c38bba969458d6aa4161adcedcb2b38fc6e9708c15f8bc7b1c7145b928"
+      "ad81d9c38bba969458d6aa4161adcedcb2b38fc6e9708c15f8bc7b1c7145b928",
+      "85cafbf0f3f17ab74061710485a2415dcea6bd9a0f612a5e1b0cad2e005d10c6"
     ],
     "web_pck": [
       "14cbb4c171af30a0b20b2466620f60c3e89a88fbd93d8e2156fde3953889038d",
@@ -136,7 +158,9 @@
       "eb6991e37a8329d3b21ede199868cf2161e1007db8381082aa91c63896925f5e",
       "d804d455ae8d4c0212145261e21b3bf96d1fa7daad618c34f43dea320819300d",
       "9972a822b293a480c64de669e9144a73185890e8a622ee299d2df8330bfd69c8",
-      "07d5c89716389f4b835550034615772997220be1ec91e7d546351bc2702ff01c"
+      "07d5c89716389f4b835550034615772997220be1ec91e7d546351bc2702ff01c",
+      "42433b808134291f059c27ed475a2acc8da3b5573a6d8661303a6c9e10df55f7",
+      "dde6403affda925213a3625dbc988f4d9c18b8eb149c253eb11f41d7d5b9131f"
     ]
   }
 }
